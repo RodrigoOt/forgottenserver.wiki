@@ -10,7 +10,7 @@ Open a Terminal window and run:
 
 #### 1.2. Installing software and libraries
 
-The following command will install Git, CMake and the libraries used by The Forgotten Server:
+The following command will install Git, CMake and the libraries used by The Forgotten Server.
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
