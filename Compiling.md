@@ -4,6 +4,7 @@ The Forgotten Server can be compiled on a variety of operating systems. We curre
 * [[Compiling on FreeBSD]]
 * [[Compiling on Mac OS X]]
 * [[Compiling on Ubuntu]]
+* [[Compiling on Arch Linux]]
 
 No worries if your system is not listed above, chances are that it can be compiled on your system anyway, but you will have to download and install the required software and libraries on your own. If your system has a package manager, you could save a couple of hours by installing them from the package manager instead of manually downloading and compiling the packages from their respective websites.
 
