@@ -5,3 +5,4 @@
 ### [[Compiling on FreeBSD]]
 ### [[Compiling on Mac OS X]]
 ### [[Compiling on Ubuntu]]
+### [[Compiling on Arch Linux]]
