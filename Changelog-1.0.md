@@ -1,0 +1,82 @@
+#### Engine
+* Optimized hangables code
+* Optimized removeItemOfType (around twice as fast)
+* Significantly reduced memory footprint (over 15%)
+* Removed exception tracer
+* Removed GUI
+* Removed ingame account manager
+* Removed SimOne's XML NPC system
+* Removed relational and binary house storage (no longer configurable, binary-tilebased is always used now)
+* Removed unused heal map
+* Fixed bugs with hangables
+* Fixed possible crash with monster spells
+* Fixed bug with /reload items
+
+#### Features
+* Game protocol 10.1 support
+* Browse Field
+
+#### Security
+* Added protection against packet flood
+	* maxPacketsPerSecond in config.lua
+* Improved protection against connection flood
+* Fixed buffer overflow in NetworkMessage
+
+#### Source code
+* Moved to GitHub
+* Using C++11 features
+* Improved portability
+	* Now compiles on FreeBSD and Mac OS X
+* Removed libboost_regex dependency
+
+#### Database
+* Added table guild_membership and removed rank_id and guildnick from players table
+* New bans structure
+* Removed SQLite database driver (only supports MySQL now)
+* Storing online players in players_online (online column removed from players)
+* Storing player skills in players table instead of player_skills
+* Storing player record in database instead of playersRecord.txt
+* Storing message of the day data in database instead of lastMotd.txt
+
+#### Script interface
+* Global script interface
+* Lua 5.2 compatibility
+* Chat channel events
+	* canJoin(cid)
+	* onJoin(cid)
+	* onLeave(cid)
+	* onSpeak(cid, type, message)
+* Lua event onPrepareDeath has been enabled for all creatures
+* Lua metatables to represent classes
+	* Creature
+		* Monster
+		* NPC
+		* Player
+	* Group
+	* Guild
+	* House
+	* Item
+		* Container
+	* ItemType
+	* ModalWindow
+	* NetworkMessage
+	* Position
+	* Town
+	* Tile
+	* Vocation
+* New creature events
+	* onModalWindow(cid, modalWindowId, buttonId, choiceId)
+	* onTextEdit(cid, item, text)
+* New Lua functions
+	* sendChannelMessage(channelId, type, message)
+	* getPlayerAccountType(cid)
+* Moved database migrations to scripts in data/migrations/
+* Moved old Lua functions to compat.lua and implemented them using the new metatable functions
+
+#### Data pack
+* Added bed modification kits script
+* Moved groups from database to data/XML/groups.xml
+* Added offline training statues scrip
+* Updated rope scripts
+* Updated items
+* Updated spells
