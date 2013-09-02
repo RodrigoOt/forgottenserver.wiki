@@ -77,7 +77,7 @@
 #### Data pack
 * Added bed modification kits script
 * Moved groups from database to data/XML/groups.xml
-* Added offline training statues scrip
+* Added offline training statues script
 * Updated rope scripts
 * Updated items
 * Updated spells
