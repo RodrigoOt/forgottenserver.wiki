@@ -1,5 +1,6 @@
 =====================
 #### Engine
+* Using pugixml (header-only library) instead of libxml2
 * Optimized hangables code
 * Optimized removeItemOfType (around twice as fast)
 * Significantly reduced memory footprint (over 15%)
@@ -29,6 +30,7 @@
 * Improved portability
 	* Now compiles on FreeBSD and Mac OS X
 * Removed libboost_regex dependency
+* Removed libxml2 dependency
 
 #### Database
 * Added table guild_membership and removed rank_id and guildnick from players table
