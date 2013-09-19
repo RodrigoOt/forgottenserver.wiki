@@ -18,7 +18,6 @@ You will have to install [CMake](http://www.cmake.org/) to generate build files 
 
 The following libraries are required to compile The Forgotten Server:
 * [Boost](http://boost.org/)
-* [Libxml2](http://www.xmlsoft.org/)
 * [GMP](http://gmplib.org/)
 * [Lua](http://www.lua.org/)
 * [MySQL C connector](http://dev.mysql.com/downloads/connector/c/)
