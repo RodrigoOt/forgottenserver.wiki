@@ -19,12 +19,14 @@
 #### Features
 * Game protocol 10.1 support
 * Browse Field
+* You can now choose default outfits by unlocking them in outfits.xml
 
 #### Security
 * Added protection against packet flood
 	* maxPacketsPerSecond in config.lua
 * Improved protection against connection flood
 * Fixed buffer overflow in NetworkMessage
+* Fixed issues in the RSA implementation
 
 #### Source code
 * Moved to GitHub
