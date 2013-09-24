@@ -1,5 +1,6 @@
 =====================
 #### Engine
+* Complete invisibility for monsters (no longer visible to client when they are invisible)
 * Using pugixml (header-only library) instead of libxml2
 * Optimized hangables code
 * Optimized removeItemOfType (around twice as fast)
