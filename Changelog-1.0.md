@@ -15,6 +15,7 @@
 * Fixed bugs with hangables
 * Fixed possible crash with monster spells
 * Fixed bug with /reload items
+* Fixed memory leak with reload command on script environments
 
 #### Features
 * Game protocol 10.1 support
