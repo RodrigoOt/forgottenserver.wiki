@@ -23,6 +23,7 @@
 * You can now choose default outfits by unlocking them in outfits.xml
 
 #### Security
+* Added timestamp and random value to gameworld authentication packet to prevent MITM attacks
 * Added protection against packet flood
 	* maxPacketsPerSecond in config.lua
 * Improved protection against connection flood
