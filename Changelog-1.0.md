@@ -12,6 +12,7 @@
 * Removed relational and binary house storage (no longer configurable, binary-tilebased is always used now)
 * Removed unused heal map
 * Removed MD5 as a password type option
+* Rewritten SHA-1 implementation
 * Fixed bugs with hangables
 * Fixed possible crash with monster spells
 * Fixed bug with /reload items
