@@ -19,7 +19,7 @@
 * Fixed memory leak with reload command on script environments
 
 #### Features
-* Game protocol 10.1 support
+* Game protocol 10.10 and 10.20 support
 * Browse Field
 * You can now choose default outfits by unlocking them in outfits.xml
 
