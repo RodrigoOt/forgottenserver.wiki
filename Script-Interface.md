@@ -1,4 +1,14 @@
-The scripting interface in The Forgotten Server is supported by the Lua programming language. You can customize the server with scripts for action events (using items), chat channel events (joining, speaking and leaving), creature events (login, logout and death), global events (startup, shutdown, players record, timed, intervals), monster events (artificial intelligence), movements (creature step in/out, moving items), npcs (artificial intelligence), raids, talkactions (speaking in local chat) and weapons.
+The scripting interface in The Forgotten Server is supported by the Lua programming language. You can customize the server with scripts for the following interfaces:
+* Action events (using items)
+* Chat channel events (joining, speaking and leaving)
+* Creature events (login, logout and death)
+* Global events (startup, shutdown, players record, timed, intervals)
+* Monster events (artificial intelligence)
+* Movements (creature step in/out, moving items)
+* NPCs (artificial intelligence)
+* Raids
+* Talkactions (speaking in local chat)
+* Weapons
 
 ### Metatables
 Lua does not have a class system. However, it is possible to emulate a similar system in Lua, called **Metatables**.
