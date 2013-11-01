@@ -1,6 +1,7 @@
 =====================
 #### Engine
 * Complete invisibility for monsters (no longer visible to client when they are invisible)
+* Rework damage messages to group elemental damages as secondary in the same damage packet
 * Using pugixml (header-only library) instead of libxml2
 * Optimized hangables code
 * Optimized removeItemOfType (around twice as fast)
