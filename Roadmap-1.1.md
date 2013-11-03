@@ -5,7 +5,7 @@
 * Rewrite admin protocol
 	* allow clients to send Lua code for the server to execute
 * Add stronger hashing options
-	* perhaps bcrypt
+	* perhaps PBKDF2/scrypt
 	* preferably without external dependencies
 * Use max packet length from MySQL in DBInsert class to know when it is appropriate to execute the query
 * Custom item attributes
