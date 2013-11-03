@@ -1,4 +1,4 @@
-### 1. Download the required software
+#### 1. Download the required software
 
 To compile The Forgotten Server on Windows, you will need:
 * [Visual Studio 2013](http://www.microsoft.com/visualstudio/eng/visual-studio-2013) (compiler)
