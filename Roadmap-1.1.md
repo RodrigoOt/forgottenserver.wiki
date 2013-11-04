@@ -9,3 +9,4 @@
 	* preferably without external dependencies
 * Use max packet length from MySQL in DBInsert class to know when it is appropriate to execute the query
 * Custom item attributes
+* Recover from CR_SERVER_LOST and CR_SERVER_GONE_ERROR errors in Database (block threads until we're reconnected)
