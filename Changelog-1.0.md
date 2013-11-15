@@ -18,9 +18,10 @@
 * Fixed possible crash with monster spells
 * Fixed bug with /reload items
 * Fixed memory leak with reload command on script environments
+* Fixed client debug assertions with large packets
 
 #### Features
-* Game protocol 10.21 support
+* Game protocol 10.21/10.22 support
 * Browse Field
 * You can now choose default outfits by unlocking them in outfits.xml
 
@@ -38,6 +39,7 @@
 * Improved portability
 	* Now compiles on FreeBSD and Mac OS X
 * Removed libboost_regex dependency
+* Removed libboost_thread dependency
 * Removed libxml2 dependency
 
 #### Database
@@ -90,4 +92,5 @@
 * Added offline training statues script
 * Updated rope scripts
 * Updated items
+* Updated monsters
 * Updated spells
