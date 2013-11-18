@@ -12,7 +12,8 @@
 * Removed SimOne's XML NPC system
 * Removed relational and binary house storage (no longer configurable, binary-tilebased is always used now)
 * Removed unused heal map
-* Removed MD5 as a password type option
+* Removed builtin server save each minutes and global server save code and added an example global event for a global server save
+* Removed MD5 and plaintext as a password type options
 * Rewritten SHA-1 implementation
 * Fixed bugs with hangables
 * Fixed possible crash with monster spells
