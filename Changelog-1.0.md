@@ -3,7 +3,6 @@
 * Complete invisibility for monsters (no longer visible to client when they are invisible)
 * Rework damage messages to group elemental damages as secondary in the same damage packet
 * Using pugixml (header-only library) instead of libxml2
-* Moved almost all commands to talkactions
 * Moved global server save code to startup.lua
 * Optimized hangables code
 * Optimized removeItemOfType (around twice as fast)
@@ -79,10 +78,13 @@
 	* onSpeak(cid, type, message)
 * Lua event onPrepareDeath has been enabled for all creatures
 * Lua metatables to represent classes
+	* Combat
+	* Condition
 	* Creature
 		* Monster
 		* NPC
 		* Player
+	* Game
 	* Group
 	* Guild
 	* House
@@ -90,7 +92,9 @@
 		* Container
 	* ItemType
 	* ModalWindow
+	* MonsterType
 	* NetworkMessage
+	* Party
 	* Position
 	* Town
 	* Tile
@@ -107,6 +111,7 @@
 #### Data pack
 * Added bed modification kits script
 * Moved groups from database to data/XML/groups.xml
+* Moved almost all commands to talkactions
 * Added offline training statues script
 * Updated rope scripts
 * Updated items
