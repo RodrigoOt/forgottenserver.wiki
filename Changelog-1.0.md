@@ -3,8 +3,11 @@
 * Complete invisibility for monsters (no longer visible to client when they are invisible)
 * Rework damage messages to group elemental damages as secondary in the same damage packet
 * Using pugixml (header-only library) instead of libxml2
+* Moved almost all commands to talkactions
+* Moved global server save code to startup.lua
 * Optimized hangables code
 * Optimized removeItemOfType (around twice as fast)
+* Optimized PropWriteStream allocation strategy and significantly decreased amount of heap allocations done during saves
 * Significantly reduced memory footprint (over 15%)
 * Removed exception tracer
 * Removed GUI
@@ -22,7 +25,7 @@
 * Fixed client debug assertions with large packets
 
 #### Features
-* Game protocol 10.21/10.22 support
+* Game protocol 10.31 support
 * Browse Field
 * You can now choose default outfits by unlocking them in outfits.xml
 
@@ -51,8 +54,22 @@
 * Storing player skills in players table instead of player_skills
 * Storing player record in database instead of playersRecord.txt
 * Storing message of the day data in database instead of lastMotd.txt
+* Possibility to use UNIX socket instead of TCP connection to MySQL (mysqlSock in config.lua)
 
 #### Script interface
+* Events
+	* Party
+		* onJoin
+		* onLeave
+		* onDisband
+	* Player
+		* onLook
+		* onLookInBattleList
+		* onLookInTrade
+		* onLookInShop
+		* onMoveItem
+		* onMoveCreature
+		* onTurn
 * Global script interface
 * Lua 5.2 compatibility
 * Chat channel events
