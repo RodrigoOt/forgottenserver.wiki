@@ -13,7 +13,7 @@ To download the source code, you will need [Git](http://git-scm.com/) (alternati
 
 	$ git clone https://github.com/otland/forgottenserver.git
 
-To compile the required libraries and The Forgotten Server, you will need a compiler and a set of libraries. We recommend [gcc](http://gcc.gnu.org/) or [Clang](http://clang.llvm.org/).
+To compile the required libraries and The Forgotten Server, you will need a compiler and a set of libraries. We recommend [GCC](http://gcc.gnu.org/) or [Clang](http://clang.llvm.org/).
 
 You will have to install [CMake](http://www.cmake.org/) to generate build files for your compiler.
 
