@@ -7,6 +7,7 @@
 * Optimized hangables code
 * Optimized removeItemOfType (around twice as fast)
 * Optimized PropWriteStream allocation strategy and significantly decreased amount of heap allocations done during saves
+* Optimized clean map code (~130x speedup)
 * Significantly reduced memory footprint (over 15%)
 * Removed exception tracer
 * Removed GUI
@@ -24,7 +25,7 @@
 * Fixed client debug assertions with large packets
 
 #### Features
-* Game protocol 10.31 - 10.34 support
+* Game protocol 10.36 support
 * Browse Field
 * You can now choose default outfits by unlocking them in outfits.xml
 
@@ -68,6 +69,7 @@
 		* onLookInShop
 		* onMoveItem
 		* onMoveCreature
+		* onTradeRequest
 		* onTurn
 * Global script interface
 * Lua 5.2 compatibility
@@ -82,7 +84,7 @@
 	* Condition
 	* Creature
 		* Monster
-		* NPC
+		* Npc
 		* Player
 	* Game
 	* Group
