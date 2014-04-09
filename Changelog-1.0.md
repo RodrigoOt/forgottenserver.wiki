@@ -55,6 +55,7 @@
 * Storing player record in database instead of playersRecord.txt
 * Storing message of the day data in database instead of lastMotd.txt
 * Possibility to use UNIX socket instead of TCP connection to MySQL (mysqlSock in config.lua)
+* Recover from CR_SERVER_LOST and CR_SERVER_GONE_ERROR errors in Database (block threads until we're reconnected)
 
 #### Script interface
 * Events
