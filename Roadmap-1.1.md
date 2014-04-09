@@ -11,4 +11,4 @@
 * Custom item attributes
 * Recover from CR_SERVER_LOST and CR_SERVER_GONE_ERROR errors in Database (block threads until we're reconnected)
 * Lua scripts for quests
-
+* XTEA SIMD
