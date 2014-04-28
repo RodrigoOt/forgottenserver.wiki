@@ -1,3 +1,5 @@
+To compile The Forgotten Server on Debian GNU/Linux you must be using Debian 7 (wheezy) or newer. Debian 6 (squeeze) and older versions are not supported.
+
 ### 1. Install the required software
 
 The following command will install Git, CMake, a compiler and the libraries used by The Forgotten Server.
