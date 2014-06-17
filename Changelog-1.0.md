@@ -25,7 +25,7 @@
 * Fixed client debug assertions with large packets
 
 #### Features
-* Game protocol 10.36 support
+* Game protocol 10.41 support
 * Browse Field
 * You can now choose default outfits by unlocking them in outfits.xml
 
