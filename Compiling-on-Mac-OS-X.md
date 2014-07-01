@@ -6,7 +6,7 @@ Homebrew is a package manager for Mac OS X. It uses formulae scripts to compile 
 
 Open a Terminal window and run:
 
-	$ ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
+	$ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
 #### 1.2. Installing software and libraries
 
