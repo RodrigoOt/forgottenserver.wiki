@@ -72,6 +72,10 @@
 		* onMoveCreature
 		* onTradeRequest
 		* onTurn
+		* onTradeRequest
+		* onTradeAccept
+		* onGainExperience
+		* onLoseExperience
 * Global script interface
 * Lua 5.2 compatibility
 * Chat channel events
@@ -103,8 +107,11 @@
 	* Tile
 	* Vocation
 * New creature events
-	* onModalWindow(cid, modalWindowId, buttonId, choiceId)
-	* onTextEdit(cid, item, text)
+	* onModalWindow(player, modalWindowId, buttonId, choiceId)
+	* onTextEdit(player, item, text)
+	* onExtendedOpcode(player, opcode, buffer)
+	* onHealthChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)
+	* onManaChange(creature, attacker, manaChange, origin)
 * New Lua functions
 	* sendChannelMessage(channelId, type, message)
 	* getPlayerAccountType(cid)
