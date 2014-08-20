@@ -2,7 +2,6 @@ Actions stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-		
 ###Available events:
 [onUse()](#onUse)  
 
