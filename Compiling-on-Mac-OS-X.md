@@ -1,6 +1,6 @@
-### 1. Install the required software
+#### 1. Install the required software
 
-#### 1.1. Installing Homebrew
+##### 1.1. Installing Homebrew
 
 Homebrew is a package manager for Mac OS X. It uses formulae scripts to compile the software on your system. If you already have Homebrew installed, you can skip this step.
 
@@ -8,7 +8,7 @@ Open a Terminal window and run:
 
 	$ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
-#### 1.2. Installing software and libraries
+##### 1.2. Installing software and libraries
 
 The following command will install Git, CMake and the libraries used by The Forgotten Server.
 
