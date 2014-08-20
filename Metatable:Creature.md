@@ -6,7 +6,6 @@ Creating an instance of the Creature metatable (2 options):
 local creature = Creature(uid)
 local creature = Creature(name)
 ```
-		
 ###Available methods:
 [addCondition()](#addCondition)  
 [addHealth()](#addHealth)  
