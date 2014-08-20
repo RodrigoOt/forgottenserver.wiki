@@ -2,7 +2,6 @@ Chat stuff... (TODO)
 ```Lua
 -- Empty!
 ```
-		
 ###Available events:
 [canJoin()](#canJoin)  
 [onJoin()](#onJoin)  
