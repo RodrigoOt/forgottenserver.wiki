@@ -1,4 +1,4 @@
-### 1. Install the required software
+#### 1. Install the required software
 
 The following commands will install Bash, Git, CMake, g++ and the libraries used by The Forgotten Server.
 
