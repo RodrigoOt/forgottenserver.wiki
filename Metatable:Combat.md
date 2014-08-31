@@ -1,12 +1,12 @@
 No description available at the moment.
 ###Available methods:
-[execute()](#execute)  
-[setArea()](#setArea)  
-[setCallback()](#setCallback)  
-[setCondition()](#setCondition)  
-[setFormula()](#setFormula)  
-[setOrigin()](#setOrigin)  
-[setParameter()](#setParameter)  
+[execute(creature, variant)](#execute)  
+[setArea(area)](#setArea)  
+[setCallback(key, function)](#setCallback)  
+[setCondition(condition)](#setCondition)  
+[setFormula(type, mina, minb, maxa, maxb)](#setFormula)  
+[setOrigin(origin)](#setOrigin)  
+[setParameter(key, value)](#setParameter)  
 
 
 ***
@@ -18,8 +18,8 @@ local combat = Combat()
 combat:execute(creature, variant)
 ```
 > **Description:** N/A  
-> **Parameters:** creature, variant
-> **Returns:** boolean
+> **Parameters:** creature, variant  
+> **Returns:** boolean  
 > **Example:** 
 ```Lua
 N/A  
@@ -35,8 +35,8 @@ local combat = Combat()
 combat:setArea(area)
 ```
 > **Description:** N/A  
-> **Parameters:** area
-> **Returns:** boolean (true)
+> **Parameters:** area  
+> **Returns:** boolean (true)  
 > **Example:** 
 ```Lua
 N/A  
@@ -52,8 +52,8 @@ local combat = Combat()
 combat:setCallback(key, function)
 ```
 > **Description:** N/A  
-> **Parameters:** key, function
-> **Returns:** boolean
+> **Parameters:** key, function  
+> **Returns:** boolean  
 > **Example:** 
 ```Lua
 N/A  
@@ -69,8 +69,8 @@ local combat = Combat()
 combat:setCondition(condition)
 ```
 > **Description:** N/A  
-> **Parameters:** condition
-> **Returns:** boolean (true)
+> **Parameters:** condition  
+> **Returns:** boolean (true)  
 > **Example:** 
 ```Lua
 N/A  
@@ -86,8 +86,8 @@ local combat = Combat()
 combat:setFormula(type, mina, minb, maxa, maxb)
 ```
 > **Description:** N/A  
-> **Parameters:** type, mina, minb, maxa, maxb
-> **Returns:** boolean (true)
+> **Parameters:** type, mina, minb, maxa, maxb  
+> **Returns:** boolean (true)  
 > **Example:** 
 ```Lua
 N/A  
@@ -103,8 +103,8 @@ local combat = Combat()
 combat:setOrigin(origin)
 ```
 > **Description:** N/A  
-> **Parameters:** origin
-> **Returns:** boolean (true)
+> **Parameters:** origin  
+> **Returns:** boolean (true)  
 > **Example:** 
 ```Lua
 N/A  
@@ -120,8 +120,8 @@ local combat = Combat()
 combat:setParameter(key, value)
 ```
 > **Description:** N/A  
-> **Parameters:** key, value
-> **Returns:** boolean (true if the value was set, false if there's no such combat key)
+> **Parameters:** key, value  
+> **Returns:** boolean (true if the value was set, false if there's no such combat key)  
 > **Example:** 
 ```Lua
 N/A  
