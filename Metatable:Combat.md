@@ -14,12 +14,12 @@ No description available at the moment.
 <a name="execute"/>
 ###### execute()
 ```Lua
-local combat = Combat(...)
-combat:execute()
+local combat = Combat()
+combat:execute(creature, variant)
 ```
 > **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
+> **Parameters:** creature, variant
+> **Returns:** boolean
 > **Example:** 
 ```Lua
 N/A  
@@ -31,12 +31,12 @@ Added in version: 1.0
 <a name="setArea"/>
 ###### setArea()
 ```Lua
-local combat = Combat(...)
-combat:setArea()
+local combat = Combat()
+combat:setArea(area)
 ```
 > **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
+> **Parameters:** area
+> **Returns:** boolean (true)
 > **Example:** 
 ```Lua
 N/A  
@@ -48,12 +48,12 @@ Added in version: 1.0
 <a name="setCallback"/>
 ###### setCallback()
 ```Lua
-local combat = Combat(...)
-combat:setCallback()
+local combat = Combat()
+combat:setCallback(key, function)
 ```
 > **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
+> **Parameters:** key, function
+> **Returns:** boolean
 > **Example:** 
 ```Lua
 N/A  
@@ -65,12 +65,12 @@ Added in version: 1.0
 <a name="setCondition"/>
 ###### setCondition()
 ```Lua
-local combat = Combat(...)
-combat:setCondition()
+local combat = Combat()
+combat:setCondition(condition)
 ```
 > **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
+> **Parameters:** condition
+> **Returns:** boolean (true)
 > **Example:** 
 ```Lua
 N/A  
@@ -82,12 +82,12 @@ Added in version: 1.0
 <a name="setFormula"/>
 ###### setFormula()
 ```Lua
-local combat = Combat(...)
-combat:setFormula()
+local combat = Combat()
+combat:setFormula(type, mina, minb, maxa, maxb)
 ```
 > **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
+> **Parameters:** type, mina, minb, maxa, maxb
+> **Returns:** boolean (true)
 > **Example:** 
 ```Lua
 N/A  
@@ -99,12 +99,12 @@ Added in version: 1.0
 <a name="setOrigin"/>
 ###### setOrigin()
 ```Lua
-local combat = Combat(...)
-combat:setOrigin()
+local combat = Combat()
+combat:setOrigin(origin)
 ```
 > **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
+> **Parameters:** origin
+> **Returns:** boolean (true)
 > **Example:** 
 ```Lua
 N/A  
@@ -116,12 +116,12 @@ Added in version: 1.0
 <a name="setParameter"/>
 ###### setParameter()
 ```Lua
-local combat = Combat(...)
-combat:setParameter()
+local combat = Combat()
+combat:setParameter(key, value)
 ```
 > **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
+> **Parameters:** key, value
+> **Returns:** boolean (true if the value was set, false if there's no such combat key)
 > **Example:** 
 ```Lua
 N/A  
