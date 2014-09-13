@@ -8,6 +8,7 @@ The scripting interface in The Forgotten Server is supported by the Lua programm
 * [[NPCs (artificial intelligence)|Interface:NPCs]]
 * [[Raids|Interface:Raids]]
 * [[Talkactions (speaking in local chat)|Interface:Talkactions]]
+* [[Spells|Interface:Spells]]
 * [[Weapons|Interface:Weapons]]
 
 ### Global
