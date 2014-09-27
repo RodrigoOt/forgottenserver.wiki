@@ -11,3 +11,6 @@
 * Custom item attributes
 * Lua scripts for quests
 * XTEA SIMD
+* Use of more C++11 features:
+	* final/override
+	* emplace for map insertions
