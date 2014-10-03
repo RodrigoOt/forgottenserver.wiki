@@ -1,57 +1,48 @@
 No description available at the moment.
 ###Available methods:
-[getNumber()](#getNumber)  
-[getPosition()](#getPosition)  
-[getString()](#getString)  
+[getNumber()](#getNumber{})  
+[getString()](#getString{})  
+[getPosition()](#getPosition{})  
 
 
 ***
 
-<a name="getNumber"/>
+<a name="getNumber{}"/>
 ###### getNumber()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local variant = Variant(...)
 variant:getNumber()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getPosition"/>
-###### getPosition()
-```Lua
-local variant = Variant(...)
-variant:getPosition()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getString"/>
+<a name="getString{}"/>
 ###### getString()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local variant = Variant(...)
 variant:getString()
 ```
+> **Added in version:** 1.0
+
+***
+
+<a name="getPosition{}"/>
+###### getPosition()
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** None  
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local variant = Variant(...)
+variant:getPosition()
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
