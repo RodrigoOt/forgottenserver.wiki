@@ -1,345 +1,273 @@
 No description available at the moment.
 ###Available methods:
-[addByte()](#addByte)  
-[addDouble()](#addDouble)  
-[addItem()](#addItem)  
-[addItemId()](#addItemId)  
-[addPosition()](#addPosition)  
-[addString()](#addString)  
-[addU16()](#addU16)  
-[addU32()](#addU32)  
-[addU64()](#addU64)  
-[delete()](#delete)  
-[getByte()](#getByte)  
-[getPosition()](#getPosition)  
-[getString()](#getString)  
-[getU16()](#getU16)  
-[getU32()](#getU32)  
-[getU64()](#getU64)  
-[reset()](#reset)  
-[sendToPlayer()](#sendToPlayer)  
-[skipBytes()](#skipBytes)  
+[addByte(number)](#addByte{number})  
+[addDouble(number)](#addDouble{number})  
+[addItem(item)](#addItem{item})  
+[addItemId(itemId)](#addItemId{itemId})  
+[addPosition(position)](#addPosition{position})  
+[addString(string)](#addString{string})  
+[addU16(number)](#addU16{number})  
+[addU32(number)](#addU32{number})  
+[addU64(number)](#addU64{number})  
+[getByte()](#getByte{})  
+[getPosition()](#getPosition{})  
+[getString()](#getString{})  
+[getU16()](#getU16{})  
+[getU32()](#getU32{})  
+[getU64()](#getU64{})  
+[reset()](#reset{})  
+[sendToPlayer(player)](#sendToPlayer{player})  
+[skipBytes(number)](#skipBytes{number})  
 
 
 ***
 
-<a name="addByte"/>
-###### addByte()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:addByte()
-```
+<a name="addByte{number}"/>
+###### addByte(number)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:addByte(any_number)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addDouble"/>
-###### addDouble()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:addDouble()
-```
+<a name="addDouble{number}"/>
+###### addDouble(number)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:addDouble(any_number)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addItem"/>
-###### addItem()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:addItem()
-```
+<a name="addItem{item}"/>
+###### addItem(item)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_item_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:addItem(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addItemId"/>
-###### addItemId()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:addItemId()
-```
+<a name="addItemId{itemId}"/>
+###### addItemId(itemId)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_itemId_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:addItemId(2400)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addPosition"/>
-###### addPosition()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:addPosition()
-```
+<a name="addPosition{position}"/>
+###### addPosition(position)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_position_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:addPosition(Position())
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addString"/>
-###### addString()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:addString()
-```
+<a name="addString{string}"/>
+###### addString(string)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_string_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:addString(any_string)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addU16"/>
-###### addU16()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:addU16()
-```
+<a name="addU16{number}"/>
+###### addU16(number)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:addU16(any_number)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addU32"/>
-###### addU32()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:addU32()
-```
+<a name="addU32{number}"/>
+###### addU32(number)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:addU32(any_number)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addU64"/>
-###### addU64()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:addU64()
-```
+<a name="addU64{number}"/>
+###### addU64(number)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="delete"/>
-###### delete()
-```Lua
 local networkmessage = NetworkMessage(...)
-networkmessage:delete()
+networkmessage:addU64(any_number)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getByte"/>
+<a name="getByte{}"/>
 ###### getByte()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local networkmessage = NetworkMessage(...)
 networkmessage:getByte()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getPosition"/>
+<a name="getPosition{}"/>
 ###### getPosition()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local networkmessage = NetworkMessage(...)
 networkmessage:getPosition()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getString"/>
+<a name="getString{}"/>
 ###### getString()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local networkmessage = NetworkMessage(...)
 networkmessage:getString()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getU16"/>
+<a name="getU16{}"/>
 ###### getU16()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local networkmessage = NetworkMessage(...)
 networkmessage:getU16()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getU32"/>
+<a name="getU32{}"/>
 ###### getU32()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local networkmessage = NetworkMessage(...)
 networkmessage:getU32()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getU64"/>
+<a name="getU64{}"/>
 ###### getU64()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local networkmessage = NetworkMessage(...)
 networkmessage:getU64()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="reset"/>
+<a name="reset{}"/>
 ###### reset()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local networkmessage = NetworkMessage(...)
 networkmessage:reset()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="sendToPlayer"/>
-###### sendToPlayer()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:sendToPlayer()
-```
+<a name="sendToPlayer{player}"/>
+###### sendToPlayer(player)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_player_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:sendToPlayer(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="skipBytes"/>
-###### skipBytes()
-```Lua
-local networkmessage = NetworkMessage(...)
-networkmessage:skipBytes()
-```
+<a name="skipBytes{number}"/>
+###### skipBytes(number)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_number_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local networkmessage = NetworkMessage(...)
+networkmessage:skipBytes(any_number)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
