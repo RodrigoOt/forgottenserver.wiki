@@ -1,705 +1,588 @@
 No description available at the moment.
 ###Available methods:
-[canPushCreatures()](#canPushCreatures)  
-[canPushItems()](#canPushItems)  
-[getArmor()](#getArmor)  
-[getAttackList()](#getAttackList)  
-[getBaseSpeed()](#getBaseSpeed)  
-[getChangeTargetChance()](#getChangeTargetChance)  
-[getChangeTargetSpeed()](#getChangeTargetSpeed)  
-[getCombatImmunities()](#getCombatImmunities)  
-[getConditionImmunities()](#getConditionImmunities)  
-[getCorpseId()](#getCorpseId)  
-[getCreatureEvents()](#getCreatureEvents)  
-[getDefense()](#getDefense)  
-[getDefenseList()](#getDefenseList)  
-[getElementList()](#getElementList)  
-[getExperience()](#getExperience)  
-[getHealth()](#getHealth)  
-[getLight()](#getLight)  
-[getLoot()](#getLoot)  
-[getManaCost()](#getManaCost)  
-[getMaxHealth()](#getMaxHealth)  
-[getMaxSummons()](#getMaxSummons)  
-[getName()](#getName)  
-[getNameDescription()](#getNameDescription)  
-[getOutfit()](#getOutfit)  
-[getRace()](#getRace)  
-[getRunHealth()](#getRunHealth)  
-[getStaticAttackChance()](#getStaticAttackChance)  
-[getSummonList()](#getSummonList)  
-[getTargetDistance()](#getTargetDistance)  
-[getVoices()](#getVoices)  
-[getYellChance()](#getYellChance)  
-[getYellSpeedTicks()](#getYellSpeedTicks)  
-[isAttackable()](#isAttackable)  
-[isConvinceable()](#isConvinceable)  
-[isHealthShown()](#isHealthShown)  
-[isHostile()](#isHostile)  
-[isIllusionable()](#isIllusionable)  
-[isPushable()](#isPushable)  
-[isSummonable()](#isSummonable)  
+[canPushCreatures()](#canPushCreatures{})  
+[canPushItems()](#canPushItems{})  
+[getArmor()](#getArmor{})  
+[getAttackList()](#getAttackList{})  
+[getBaseSpeed()](#getBaseSpeed{})  
+[getChangeTargetChance()](#getChangeTargetChance{})  
+[getChangeTargetSpeed()](#getChangeTargetSpeed{})  
+[getCombatImmunities()](#getCombatImmunities{})  
+[getConditionImmunities()](#getConditionImmunities{})  
+[getCorpseId()](#getCorpseId{})  
+[getCreatureEvents()](#getCreatureEvents{})  
+[getDefense()](#getDefense{})  
+[getDefenseList()](#getDefenseList{})  
+[getElementList()](#getElementList{})  
+[getExperience()](#getExperience{})  
+[getHealth()](#getHealth{})  
+[getLight()](#getLight{})  
+[getLoot()](#getLoot{})  
+[getManaCost()](#getManaCost{})  
+[getMaxHealth()](#getMaxHealth{})  
+[getMaxSummons()](#getMaxSummons{})  
+[getName()](#getName{})  
+[getNameDescription()](#getNameDescription{})  
+[getOutfit()](#getOutfit{})  
+[getRace()](#getRace{})  
+[getRunHealth()](#getRunHealth{})  
+[getStaticAttackChance()](#getStaticAttackChance{})  
+[getSummonList()](#getSummonList{})  
+[getTargetDistance()](#getTargetDistance{})  
+[getVoices()](#getVoices{})  
+[getYellChance()](#getYellChance{})  
+[getYellSpeedTicks()](#getYellSpeedTicks{})  
+[isAttackable()](#isAttackable{})  
+[isConvinceable()](#isConvinceable{})  
+[isHealthShown()](#isHealthShown{})  
+[isHostile()](#isHostile{})  
+[isIllusionable()](#isIllusionable{})  
+[isPushable()](#isPushable{})  
+[isSummonable()](#isSummonable{})  
 
 
 ***
 
-<a name="canPushCreatures"/>
+<a name="canPushCreatures{}"/>
 ###### canPushCreatures()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:canPushCreatures()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="canPushItems"/>
+<a name="canPushItems{}"/>
 ###### canPushItems()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:canPushItems()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getArmor"/>
+<a name="getArmor{}"/>
 ###### getArmor()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getArmor()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getAttackList"/>
+<a name="getAttackList{}"/>
 ###### getAttackList()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getAttackList()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getBaseSpeed"/>
+<a name="getBaseSpeed{}"/>
 ###### getBaseSpeed()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getBaseSpeed()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getChangeTargetChance"/>
+<a name="getChangeTargetChance{}"/>
 ###### getChangeTargetChance()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getChangeTargetChance()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getChangeTargetSpeed"/>
+<a name="getChangeTargetSpeed{}"/>
 ###### getChangeTargetSpeed()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getChangeTargetSpeed()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getCombatImmunities"/>
+<a name="getCombatImmunities{}"/>
 ###### getCombatImmunities()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getCombatImmunities()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getConditionImmunities"/>
+<a name="getConditionImmunities{}"/>
 ###### getConditionImmunities()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getConditionImmunities()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getCorpseId"/>
+<a name="getCorpseId{}"/>
 ###### getCorpseId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getCorpseId()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getCreatureEvents"/>
+<a name="getCreatureEvents{}"/>
 ###### getCreatureEvents()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getCreatureEvents()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDefense"/>
+<a name="getDefense{}"/>
 ###### getDefense()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getDefense()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDefenseList"/>
+<a name="getDefenseList{}"/>
 ###### getDefenseList()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getDefenseList()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getElementList"/>
+<a name="getElementList{}"/>
 ###### getElementList()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getElementList()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getExperience"/>
+<a name="getExperience{}"/>
 ###### getExperience()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getExperience()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getHealth"/>
+<a name="getHealth{}"/>
 ###### getHealth()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getHealth()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getLight"/>
+<a name="getLight{}"/>
 ###### getLight()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getLight()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getLoot"/>
+<a name="getLoot{}"/>
 ###### getLoot()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getLoot()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getManaCost"/>
+<a name="getManaCost{}"/>
 ###### getManaCost()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getManaCost()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getMaxHealth"/>
+<a name="getMaxHealth{}"/>
 ###### getMaxHealth()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getMaxHealth()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getMaxSummons"/>
+<a name="getMaxSummons{}"/>
 ###### getMaxSummons()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getMaxSummons()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getName"/>
+<a name="getName{}"/>
 ###### getName()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getName()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getNameDescription"/>
+<a name="getNameDescription{}"/>
 ###### getNameDescription()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getNameDescription()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getOutfit"/>
+<a name="getOutfit{}"/>
 ###### getOutfit()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getOutfit()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getRace"/>
+<a name="getRace{}"/>
 ###### getRace()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getRace()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getRunHealth"/>
+<a name="getRunHealth{}"/>
 ###### getRunHealth()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getRunHealth()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getStaticAttackChance"/>
+<a name="getStaticAttackChance{}"/>
 ###### getStaticAttackChance()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getStaticAttackChance()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getSummonList"/>
+<a name="getSummonList{}"/>
 ###### getSummonList()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getSummonList()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTargetDistance"/>
+<a name="getTargetDistance{}"/>
 ###### getTargetDistance()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getTargetDistance()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getVoices"/>
+<a name="getVoices{}"/>
 ###### getVoices()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getVoices()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getYellChance"/>
+<a name="getYellChance{}"/>
 ###### getYellChance()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getYellChance()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getYellSpeedTicks"/>
+<a name="getYellSpeedTicks{}"/>
 ###### getYellSpeedTicks()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:getYellSpeedTicks()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isAttackable"/>
+<a name="isAttackable{}"/>
 ###### isAttackable()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:isAttackable()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isConvinceable"/>
+<a name="isConvinceable{}"/>
 ###### isConvinceable()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:isConvinceable()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isHealthShown"/>
+<a name="isHealthShown{}"/>
 ###### isHealthShown()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:isHealthShown()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isHostile"/>
+<a name="isHostile{}"/>
 ###### isHostile()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:isHostile()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isIllusionable"/>
+<a name="isIllusionable{}"/>
 ###### isIllusionable()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:isIllusionable()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isPushable"/>
+<a name="isPushable{}"/>
 ###### isPushable()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:isPushable()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isSummonable"/>
+<a name="isSummonable{}"/>
 ###### isSummonable()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monstertype = MonsterType(...)
 monstertype:isSummonable()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
