@@ -1,75 +1,63 @@
 No description available at the moment.
 ###Available methods:
-[getSpeechBubble()](#getSpeechBubble)  
-[isNpc()](#isNpc)  
-[setMasterPos()](#setMasterPos)  
-[setSpeechBubble()](#setSpeechBubble)  
+[getSpeechBubble()](#getSpeechBubble{})  
+[isNpc()](#isNpc{})  
+[setMasterPos(pos[, radius])](#setMasterPos{pos[, radius]})  
+[setSpeechBubble(speechBubble)](#setSpeechBubble{speechBubble})  
 
 
 ***
 
-<a name="getSpeechBubble"/>
+<a name="getSpeechBubble{}"/>
 ###### getSpeechBubble()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local npc = Npc(...)
 npc:getSpeechBubble()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isNpc"/>
+<a name="isNpc{}"/>
 ###### isNpc()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local npc = Npc(...)
 npc:isNpc()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setMasterPos"/>
-###### setMasterPos()
-```Lua
-local npc = Npc(...)
-npc:setMasterPos()
-```
+<a name="setMasterPos{pos[, radius]}"/>
+###### setMasterPos(pos[, radius])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_pos_ - _No description_</li><li>_radius_ - _(optional)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local npc = Npc(...)
+npc:setMasterPos(Position(), nil)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setSpeechBubble"/>
-###### setSpeechBubble()
-```Lua
-local npc = Npc(...)
-npc:setSpeechBubble()
-```
+<a name="setSpeechBubble{speechBubble}"/>
+###### setSpeechBubble(speechBubble)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_speechBubble_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local npc = Npc(...)
+npc:setSpeechBubble(unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
