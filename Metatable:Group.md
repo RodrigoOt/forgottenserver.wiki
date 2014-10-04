@@ -1,111 +1,93 @@
 No description available at the moment.
 ###Available methods:
-[getAccess()](#getAccess)  
-[getFlags()](#getFlags)  
-[getId()](#getId)  
-[getMaxDepotItems()](#getMaxDepotItems)  
-[getMaxVipEntries()](#getMaxVipEntries)  
-[getName()](#getName)  
+[getAccess()](#getAccess{})  
+[getFlags()](#getFlags{})  
+[getId()](#getId{})  
+[getMaxDepotItems()](#getMaxDepotItems{})  
+[getMaxVipEntries()](#getMaxVipEntries{})  
+[getName()](#getName{})  
 
 
 ***
 
-<a name="getAccess"/>
+<a name="getAccess{}"/>
 ###### getAccess()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local group = Group(...)
 group:getAccess()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getFlags"/>
+<a name="getFlags{}"/>
 ###### getFlags()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local group = Group(...)
 group:getFlags()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getId"/>
+<a name="getId{}"/>
 ###### getId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local group = Group(...)
 group:getId()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getMaxDepotItems"/>
+<a name="getMaxDepotItems{}"/>
 ###### getMaxDepotItems()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local group = Group(...)
 group:getMaxDepotItems()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getMaxVipEntries"/>
+<a name="getMaxVipEntries{}"/>
 ###### getMaxVipEntries()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local group = Group(...)
 group:getMaxVipEntries()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getName"/>
+<a name="getName{}"/>
 ###### getName()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local group = Group(...)
 group:getName()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
