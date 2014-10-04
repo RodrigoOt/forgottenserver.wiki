@@ -1,345 +1,288 @@
 No description available at the moment.
 ###Available methods:
-[addFriend()](#addFriend)  
-[addTarget()](#addTarget)  
-[despawn()](#despawn)  
-[getFriendCount()](#getFriendCount)  
-[getFriendList()](#getFriendList)  
-[getSpawnPosition()](#getSpawnPosition)  
-[getTargetCount()](#getTargetCount)  
-[getTargetList()](#getTargetList)  
-[getType()](#getType)  
-[isFriend()](#isFriend)  
-[isIdle()](#isIdle)  
-[isMonster()](#isMonster)  
-[isOpponent()](#isOpponent)  
-[isTarget()](#isTarget)  
-[removeFriend()](#removeFriend)  
-[removeTarget()](#removeTarget)  
-[searchTarget()](#searchTarget)  
-[selectTarget()](#selectTarget)  
-[setIdle()](#setIdle)  
+[addFriend(creature)](#addFriend{creature})  
+[addTarget(creature[, pushFront = false])](#addTarget{creature[, pushFront = false]})  
+[despawn()](#despawn{})  
+[getFriendCount()](#getFriendCount{})  
+[getFriendList()](#getFriendList{})  
+[getSpawnPosition()](#getSpawnPosition{})  
+[getTargetCount()](#getTargetCount{})  
+[getTargetList()](#getTargetList{})  
+[getType()](#getType{})  
+[isFriend(creature)](#isFriend{creature})  
+[isIdle()](#isIdle{})  
+[isMonster()](#isMonster{})  
+[isOpponent(creature)](#isOpponent{creature})  
+[isTarget(creature)](#isTarget{creature})  
+[removeFriend(creature)](#removeFriend{creature})  
+[removeTarget(creature)](#removeTarget{creature})  
+[searchTarget([searchType = TARGETSEARCH_DEFAULT])](#searchTarget{[searchType = TARGETSEARCH_DEFAULT]})  
+[selectTarget(creature)](#selectTarget{creature})  
+[setIdle(idle)](#setIdle{idle})  
 
 
 ***
 
-<a name="addFriend"/>
-###### addFriend()
-```Lua
-local monster = Monster(...)
-monster:addFriend()
-```
+<a name="addFriend{creature}"/>
+###### addFriend(creature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local monster = Monster(...)
+monster:addFriend(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addTarget"/>
-###### addTarget()
-```Lua
-local monster = Monster(...)
-monster:addTarget()
-```
+<a name="addTarget{creature[, pushFront = false]}"/>
+###### addTarget(creature[, pushFront = false])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li><li>_pushFront_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local monster = Monster(...)
+monster:addTarget(some_userdata, false)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="despawn"/>
+<a name="despawn{}"/>
 ###### despawn()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
 monster:despawn()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getFriendCount"/>
+<a name="getFriendCount{}"/>
 ###### getFriendCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
 monster:getFriendCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getFriendList"/>
+<a name="getFriendList{}"/>
 ###### getFriendList()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
 monster:getFriendList()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getSpawnPosition"/>
+<a name="getSpawnPosition{}"/>
 ###### getSpawnPosition()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
 monster:getSpawnPosition()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTargetCount"/>
+<a name="getTargetCount{}"/>
 ###### getTargetCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
 monster:getTargetCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTargetList"/>
+<a name="getTargetList{}"/>
 ###### getTargetList()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
 monster:getTargetList()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getType"/>
+<a name="getType{}"/>
 ###### getType()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
 monster:getType()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isFriend"/>
-###### isFriend()
+<a name="isFriend{creature}"/>
+###### isFriend(creature)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
-monster:isFriend()
+monster:isFriend(some_userdata)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isIdle"/>
+<a name="isIdle{}"/>
 ###### isIdle()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
 monster:isIdle()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isMonster"/>
+<a name="isMonster{}"/>
 ###### isMonster()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local monster = Monster(...)
 monster:isMonster()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isOpponent"/>
-###### isOpponent()
-```Lua
-local monster = Monster(...)
-monster:isOpponent()
-```
+<a name="isOpponent{creature}"/>
+###### isOpponent(creature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local monster = Monster(...)
+monster:isOpponent(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isTarget"/>
-###### isTarget()
-```Lua
-local monster = Monster(...)
-monster:isTarget()
-```
+<a name="isTarget{creature}"/>
+###### isTarget(creature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local monster = Monster(...)
+monster:isTarget(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="removeFriend"/>
-###### removeFriend()
-```Lua
-local monster = Monster(...)
-monster:removeFriend()
-```
+<a name="removeFriend{creature}"/>
+###### removeFriend(creature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local monster = Monster(...)
+monster:removeFriend(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="removeTarget"/>
-###### removeTarget()
-```Lua
-local monster = Monster(...)
-monster:removeTarget()
-```
+<a name="removeTarget{creature}"/>
+###### removeTarget(creature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local monster = Monster(...)
+monster:removeTarget(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="searchTarget"/>
-###### searchTarget()
-```Lua
-local monster = Monster(...)
-monster:searchTarget()
-```
+<a name="searchTarget{[searchType = TARGETSEARCH_DEFAULT]}"/>
+###### searchTarget([searchType = TARGETSEARCH_DEFAULT])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_searchType_ - _(optional, default: TARGETSEARCH_DEFAULT)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local monster = Monster(...)
+monster:searchTarget(TARGETSEARCH_DEFAULT)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="selectTarget"/>
-###### selectTarget()
-```Lua
-local monster = Monster(...)
-monster:selectTarget()
-```
+<a name="selectTarget{creature}"/>
+###### selectTarget(creature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local monster = Monster(...)
+monster:selectTarget(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setIdle"/>
-###### setIdle()
-```Lua
-local monster = Monster(...)
-monster:setIdle()
-```
+<a name="setIdle{idle}"/>
+###### setIdle(idle)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_idle_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local monster = Monster(...)
+monster:setIdle(unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
