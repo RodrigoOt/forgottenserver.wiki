@@ -61,7 +61,7 @@ combat:setCondition(some_userdata)
 > **Example:** 
 ```Lua
 local combat = Combat(...)
-combat:setCallback(unknown, unknown)
+combat:setCallback(CALLBACK_PARAM_TARGETCREATURE, function_name)
 ```
 > **Added in version:** 1.0
 
@@ -75,7 +75,7 @@ combat:setCallback(unknown, unknown)
 > **Example:** 
 ```Lua
 local combat = Combat(...)
-combat:setParameter(unknown, unknown)
+combat:setParameter(COMBAT_PARAM_BLOCKSHIELD, true)
 ```
 > **Added in version:** 1.0
 
@@ -89,7 +89,7 @@ combat:setParameter(unknown, unknown)
 > **Example:** 
 ```Lua
 local combat = Combat(...)
-combat:setFormula(unknown, 0, 0, 1, 1)
+combat:setFormula(COMBAT_FORMULA_LEVELMAGIC, 0, 0, 1, 1)
 ```
 > **Added in version:** 1.0
 
