@@ -1,87 +1,31 @@
 No description available at the moment.
 ###Available methods:
-[clone()](#clone{})  
-[setParameter(key, value)](#setParameter{key, value})  
-[getType()](#getType{})  
-[setFormula(mina, minb, maxa, maxb)](#setFormula{mina, minb, maxa, maxb})  
-[getSubId()](#getSubId{})  
+[addDamage(rounds, time, value)](#addDamage{rounds, time, value})  
 [addOutfit(outfit)](#addOutfit{outfit})  
 [addOutfit(lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]])](#addOutfit{lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]]})  
+[clone()](#clone{})  
+[getEndTime()](#getEndTime{})  
 [getIcons()](#getIcons{})  
 [getId()](#getId{})  
+[getSubId()](#getSubId{})  
 [getTicks()](#getTicks{})  
-[getEndTime()](#getEndTime{})  
-[addDamage(rounds, time, value)](#addDamage{rounds, time, value})  
+[getType()](#getType{})  
+[setFormula(mina, minb, maxa, maxb)](#setFormula{mina, minb, maxa, maxb})  
+[setParameter(key, value)](#setParameter{key, value})  
 [setTicks(ticks)](#setTicks{ticks})  
 
 
 ***
 
-<a name="clone{}"/>
-###### clone()
+<a name="addDamage{rounds, time, value}"/>
+###### addDamage(rounds, time, value)
 > **Description:** N/A  
-> **Parameters:** None  
+> **Parameters:** <ul><li>_rounds_ - _No description_</li><li>_time_ - _No description_</li><li>_value_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
 local condition = Condition(...)
-condition:clone()
-```
-> **Added in version:** 1.0
-
-***
-
-<a name="setParameter{key, value}"/>
-###### setParameter(key, value)
-> **Description:** N/A  
-> **Parameters:** <ul><li>_key_ - _No description_</li><li>_value_ - _No description_</li></ul>
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local condition = Condition(...)
-condition:setParameter(CONDITION_PARAM_SPEED, 150)
-```
-> **Added in version:** 1.0
-
-***
-
-<a name="getType{}"/>
-###### getType()
-> **Description:** N/A  
-> **Parameters:** None  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local condition = Condition(...)
-condition:getType()
-```
-> **Added in version:** 1.0
-
-***
-
-<a name="setFormula{mina, minb, maxa, maxb}"/>
-###### setFormula(mina, minb, maxa, maxb)
-> **Description:** N/A  
-> **Parameters:** <ul><li>_mina_ - _No description_</li><li>_minb_ - _No description_</li><li>_maxa_ - _No description_</li><li>_maxb_ - _No description_</li></ul>
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local condition = Condition(...)
-condition:setFormula(0, 0, 1, 1)
-```
-> **Added in version:** 1.0
-
-***
-
-<a name="getSubId{}"/>
-###### getSubId()
-> **Description:** N/A  
-> **Parameters:** None  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local condition = Condition(...)
-condition:getSubId()
+condition:addDamage(3, 2, 5)
 ```
 > **Added in version:** 1.0
 
@@ -115,6 +59,34 @@ condition:addOutfit(0, 128, 0, 0, 0, 0, nil, nil)
 
 ***
 
+<a name="clone{}"/>
+###### clone()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:clone()
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getEndTime{}"/>
+###### getEndTime()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:getEndTime()
+```
+> **Added in version:** 1.0
+
+***
+
 <a name="getIcons{}"/>
 ###### getIcons()
 > **Description:** N/A  
@@ -143,6 +115,20 @@ condition:getId()
 
 ***
 
+<a name="getSubId{}"/>
+###### getSubId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:getSubId()
+```
+> **Added in version:** 1.0
+
+***
+
 <a name="getTicks{}"/>
 ###### getTicks()
 > **Description:** N/A  
@@ -157,29 +143,43 @@ condition:getTicks()
 
 ***
 
-<a name="getEndTime{}"/>
-###### getEndTime()
+<a name="getType{}"/>
+###### getType()
 > **Description:** N/A  
 > **Parameters:** None  
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
 local condition = Condition(...)
-condition:getEndTime()
+condition:getType()
 ```
 > **Added in version:** 1.0
 
 ***
 
-<a name="addDamage{rounds, time, value}"/>
-###### addDamage(rounds, time, value)
+<a name="setFormula{mina, minb, maxa, maxb}"/>
+###### setFormula(mina, minb, maxa, maxb)
 > **Description:** N/A  
-> **Parameters:** <ul><li>_rounds_ - _No description_</li><li>_time_ - _No description_</li><li>_value_ - _No description_</li></ul>
+> **Parameters:** <ul><li>_mina_ - _No description_</li><li>_minb_ - _No description_</li><li>_maxa_ - _No description_</li><li>_maxb_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
 local condition = Condition(...)
-condition:addDamage(3, 2, 5)
+condition:setFormula(0, 0, 1, 1)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="setParameter{key, value}"/>
+###### setParameter(key, value)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_key_ - _No description_</li><li>_value_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:setParameter(CONDITION_PARAM_SPEED, 150)
 ```
 > **Added in version:** 1.0
 
