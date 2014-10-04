@@ -1,57 +1,48 @@
 No description available at the moment.
 ###Available methods:
-[getId()](#getId)  
-[getName()](#getName)  
-[getTemplePosition()](#getTemplePosition)  
+[getId()](#getId{})  
+[getName()](#getName{})  
+[getTemplePosition()](#getTemplePosition{})  
 
 
 ***
 
-<a name="getId"/>
+<a name="getId{}"/>
 ###### getId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local town = Town(...)
 town:getId()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getName"/>
+<a name="getName{}"/>
 ###### getName()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local town = Town(...)
 town:getName()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTemplePosition"/>
+<a name="getTemplePosition{}"/>
 ###### getTemplePosition()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local town = Town(...)
 town:getTemplePosition()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
