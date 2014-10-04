@@ -1,219 +1,198 @@
 No description available at the moment.
 ###Available methods:
-[addDamage()](#addDamage)  
-[addOutfit()](#addOutfit)  
-[clone()](#clone)  
-[getEndTime()](#getEndTime)  
-[getIcons()](#getIcons)  
-[getId()](#getId)  
-[getSubId()](#getSubId)  
-[getTicks()](#getTicks)  
-[getType()](#getType)  
-[setFormula()](#setFormula)  
-[setParameter()](#setParameter)  
-[setTicks()](#setTicks)  
+[clone()](#clone{})  
+[setParameter(key, value)](#setParameter{key, value})  
+[getType()](#getType{})  
+[setFormula(mina, minb, maxa, maxb)](#setFormula{mina, minb, maxa, maxb})  
+[getSubId()](#getSubId{})  
+[addOutfit(outfit)](#addOutfit{outfit})  
+[addOutfit(lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]])](#addOutfit{lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]]})  
+[getIcons()](#getIcons{})  
+[getId()](#getId{})  
+[getTicks()](#getTicks{})  
+[getEndTime()](#getEndTime{})  
+[addDamage(rounds, time, value)](#addDamage{rounds, time, value})  
+[setTicks(ticks)](#setTicks{ticks})  
 
 
 ***
 
-<a name="addDamage"/>
-###### addDamage()
-```Lua
-local condition = Condition(...)
-condition:addDamage()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="addOutfit"/>
-###### addOutfit()
-```Lua
-local condition = Condition(...)
-condition:addOutfit()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="clone"/>
+<a name="clone{}"/>
 ###### clone()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local condition = Condition(...)
 condition:clone()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getEndTime"/>
-###### getEndTime()
+<a name="setParameter{key, value}"/>
+###### setParameter(key, value)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_key_ - _No description_</li><li>_value_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local condition = Condition(...)
-condition:getEndTime()
+condition:setParameter(CONDITION_PARAM_SPEED, 150)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getIcons"/>
-###### getIcons()
-```Lua
-local condition = Condition(...)
-condition:getIcons()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getId"/>
-###### getId()
-```Lua
-local condition = Condition(...)
-condition:getId()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getSubId"/>
-###### getSubId()
-```Lua
-local condition = Condition(...)
-condition:getSubId()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getTicks"/>
-###### getTicks()
-```Lua
-local condition = Condition(...)
-condition:getTicks()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getType"/>
+<a name="getType{}"/>
 ###### getType()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local condition = Condition(...)
 condition:getType()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setFormula"/>
-###### setFormula()
-```Lua
-local condition = Condition(...)
-condition:setFormula()
-```
+<a name="setFormula{mina, minb, maxa, maxb}"/>
+###### setFormula(mina, minb, maxa, maxb)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_mina_ - _No description_</li><li>_minb_ - _No description_</li><li>_maxa_ - _No description_</li><li>_maxb_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local condition = Condition(...)
+condition:setFormula(0, 0, 1, 1)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setParameter"/>
-###### setParameter()
-```Lua
-local condition = Condition(...)
-condition:setParameter()
-```
+<a name="getSubId{}"/>
+###### getSubId()
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** None  
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local condition = Condition(...)
+condition:getSubId()
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setTicks"/>
-###### setTicks()
-```Lua
-local condition = Condition(...)
-condition:setTicks()
-```
+<a name="addOutfit{outfit}"/>
+###### addOutfit(outfit)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_outfit_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local condition = Condition(...)
+condition:addOutfit(unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
+
+***
+
+<a name="addOutfit{lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]]}"/>
+###### addOutfit(lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_lookTypeEx_ - _No description_</li><li>_lookType_ - _No description_</li><li>_lookHead_ - _No description_</li><li>_lookBody_ - _No description_</li><li>_lookLegs_ - _No description_</li><li>_lookFeet_ - _No description_</li><li>_lookAddons_ - _(optional)_</li><li>_lookMount_ - _(optional)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:addOutfit(0, 128, 0, 0, 0, 0, nil, nil)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getIcons{}"/>
+###### getIcons()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:getIcons()
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getId{}"/>
+###### getId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:getId()
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getTicks{}"/>
+###### getTicks()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:getTicks()
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getEndTime{}"/>
+###### getEndTime()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:getEndTime()
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="addDamage{rounds, time, value}"/>
+###### addDamage(rounds, time, value)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_rounds_ - _No description_</li><li>_time_ - _No description_</li><li>_value_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:addDamage(3, 2, 5)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="setTicks{ticks}"/>
+###### setTicks(ticks)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_ticks_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:setTicks(1000)
+```
+> **Added in version:** 1.0
