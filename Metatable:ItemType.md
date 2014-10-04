@@ -1,543 +1,453 @@
 No description available at the moment.
 ###Available methods:
-[getArmor()](#getArmor)  
-[getArticle()](#getArticle)  
-[getAttack()](#getAttack)  
-[getCapacity()](#getCapacity)  
-[getDecayId()](#getDecayId)  
-[getDefense()](#getDefense)  
-[getDescription()](#getDescription)  
-[getElementDamage()](#getElementDamage)  
-[getElementType()](#getElementType)  
-[getExtraDefense()](#getExtraDefense)  
-[getFluidSource()](#getFluidSource)  
-[getId()](#getId)  
-[getName()](#getName)  
-[getPluralName()](#getPluralName)  
-[getSlotPosition()](#getSlotPosition)  
-[getTransformDeEquipId()](#getTransformDeEquipId)  
-[getTransformEquipId()](#getTransformEquipId)  
-[getType()](#getType)  
-[getWeaponType()](#getWeaponType)  
-[getWeight()](#getWeight)  
-[hasSubType()](#hasSubType)  
-[isContainer()](#isContainer)  
-[isCorpse()](#isCorpse)  
-[isDoor()](#isDoor)  
-[isFluidContainer()](#isFluidContainer)  
-[isMovable()](#isMovable)  
-[isReadable()](#isReadable)  
-[isRune()](#isRune)  
-[isStackable()](#isStackable)  
-[isWritable()](#isWritable)  
+[getArmor()](#getArmor{})  
+[getArticle()](#getArticle{})  
+[getAttack()](#getAttack{})  
+[getCapacity()](#getCapacity{})  
+[getDecayId()](#getDecayId{})  
+[getDefense()](#getDefense{})  
+[getDescription()](#getDescription{})  
+[getElementDamage()](#getElementDamage{})  
+[getElementType()](#getElementType{})  
+[getExtraDefense()](#getExtraDefense{})  
+[getFluidSource()](#getFluidSource{})  
+[getId()](#getId{})  
+[getName()](#getName{})  
+[getPluralName()](#getPluralName{})  
+[getSlotPosition()](#getSlotPosition{})  
+[getTransformDeEquipId()](#getTransformDeEquipId{})  
+[getTransformEquipId()](#getTransformEquipId{})  
+[getType()](#getType{})  
+[getWeaponType()](#getWeaponType{})  
+[getWeight([count = 1[, precise = true]])](#getWeight{[count = 1[, precise = true]]})  
+[hasSubType()](#hasSubType{})  
+[isContainer()](#isContainer{})  
+[isCorpse()](#isCorpse{})  
+[isDoor()](#isDoor{})  
+[isFluidContainer()](#isFluidContainer{})  
+[isMovable()](#isMovable{})  
+[isReadable()](#isReadable{})  
+[isRune()](#isRune{})  
+[isStackable()](#isStackable{})  
+[isWritable()](#isWritable{})  
 
 
 ***
 
-<a name="getArmor"/>
+<a name="getArmor{}"/>
 ###### getArmor()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getArmor()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getArticle"/>
+<a name="getArticle{}"/>
 ###### getArticle()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getArticle()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getAttack"/>
+<a name="getAttack{}"/>
 ###### getAttack()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getAttack()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getCapacity"/>
+<a name="getCapacity{}"/>
 ###### getCapacity()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getCapacity()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDecayId"/>
+<a name="getDecayId{}"/>
 ###### getDecayId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getDecayId()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDefense"/>
+<a name="getDefense{}"/>
 ###### getDefense()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getDefense()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDescription"/>
+<a name="getDescription{}"/>
 ###### getDescription()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getDescription()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getElementDamage"/>
+<a name="getElementDamage{}"/>
 ###### getElementDamage()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getElementDamage()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getElementType"/>
+<a name="getElementType{}"/>
 ###### getElementType()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getElementType()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getExtraDefense"/>
+<a name="getExtraDefense{}"/>
 ###### getExtraDefense()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getExtraDefense()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getFluidSource"/>
+<a name="getFluidSource{}"/>
 ###### getFluidSource()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getFluidSource()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getId"/>
+<a name="getId{}"/>
 ###### getId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getId()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getName"/>
+<a name="getName{}"/>
 ###### getName()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getName()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getPluralName"/>
+<a name="getPluralName{}"/>
 ###### getPluralName()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getPluralName()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getSlotPosition"/>
+<a name="getSlotPosition{}"/>
 ###### getSlotPosition()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getSlotPosition()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTransformDeEquipId"/>
+<a name="getTransformDeEquipId{}"/>
 ###### getTransformDeEquipId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getTransformDeEquipId()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTransformEquipId"/>
+<a name="getTransformEquipId{}"/>
 ###### getTransformEquipId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getTransformEquipId()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getType"/>
+<a name="getType{}"/>
 ###### getType()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getType()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getWeaponType"/>
+<a name="getWeaponType{}"/>
 ###### getWeaponType()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:getWeaponType()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getWeight"/>
-###### getWeight()
+<a name="getWeight{[count = 1[, precise = true]]}"/>
+###### getWeight([count = 1[, precise = true]])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_count_ - _(optional, default: 1)_</li><li>_precise_ - _(optional, default: true)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
-itemtype:getWeight()
+itemtype:getWeight(1, true)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="hasSubType"/>
+<a name="hasSubType{}"/>
 ###### hasSubType()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:hasSubType()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isContainer"/>
+<a name="isContainer{}"/>
 ###### isContainer()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:isContainer()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isCorpse"/>
+<a name="isCorpse{}"/>
 ###### isCorpse()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:isCorpse()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isDoor"/>
+<a name="isDoor{}"/>
 ###### isDoor()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:isDoor()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isFluidContainer"/>
+<a name="isFluidContainer{}"/>
 ###### isFluidContainer()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:isFluidContainer()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isMovable"/>
+<a name="isMovable{}"/>
 ###### isMovable()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:isMovable()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isReadable"/>
+<a name="isReadable{}"/>
 ###### isReadable()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:isReadable()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isRune"/>
+<a name="isRune{}"/>
 ###### isRune()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:isRune()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isStackable"/>
+<a name="isStackable{}"/>
 ###### isStackable()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:isStackable()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isWritable"/>
+<a name="isWritable{}"/>
 ###### isWritable()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local itemtype = ItemType(...)
 itemtype:isWritable()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
