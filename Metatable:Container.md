@@ -1,183 +1,153 @@
 No description available at the moment.
 ###Available methods:
-[addItem()](#addItem)  
-[addItemEx()](#addItemEx)  
-[getCapacity()](#getCapacity)  
-[getEmptySlots()](#getEmptySlots)  
-[getItem()](#getItem)  
-[getItemCountById()](#getItemCountById)  
-[getItemHoldingCount()](#getItemHoldingCount)  
-[getSize()](#getSize)  
-[hasItem()](#hasItem)  
-[isContainer()](#isContainer)  
+[isContainer()](#isContainer{})  
+[addItem(itemId[, count/subType = 1[, index = INDEX_WHEREEVER[, flags = 0]]])](#addItem{itemId[, count/subType = 1[, index = INDEX_WHEREEVER[, flags = 0]]]})  
+[addItemEx(item[, index = INDEX_WHEREEVER[, flags = 0]])](#addItemEx{item[, index = INDEX_WHEREEVER[, flags = 0]]})  
+[getItem(index)](#getItem{index})  
+[getItemHoldingCount()](#getItemHoldingCount{})  
+[getEmptySlots([recursive = false])](#getEmptySlots{[recursive = false]})  
+[getSize()](#getSize{})  
+[getCapacity()](#getCapacity{})  
+[getItemCountById(itemId[, subType = -1])](#getItemCountById{itemId[, subType = -1]})  
+[hasItem(item)](#hasItem{item})  
 
 
 ***
 
-<a name="addItem"/>
-###### addItem()
-```Lua
-local container = Container(...)
-container:addItem()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="addItemEx"/>
-###### addItemEx()
-```Lua
-local container = Container(...)
-container:addItemEx()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getCapacity"/>
-###### getCapacity()
-```Lua
-local container = Container(...)
-container:getCapacity()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getEmptySlots"/>
-###### getEmptySlots()
-```Lua
-local container = Container(...)
-container:getEmptySlots()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getItem"/>
-###### getItem()
-```Lua
-local container = Container(...)
-container:getItem()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getItemCountById"/>
-###### getItemCountById()
-```Lua
-local container = Container(...)
-container:getItemCountById()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getItemHoldingCount"/>
-###### getItemHoldingCount()
-```Lua
-local container = Container(...)
-container:getItemHoldingCount()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="getSize"/>
-###### getSize()
-```Lua
-local container = Container(...)
-container:getSize()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="hasItem"/>
-###### hasItem()
-```Lua
-local container = Container(...)
-container:hasItem()
-```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
-
-***
-
-<a name="isContainer"/>
+<a name="isContainer{}"/>
 ###### isContainer()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local container = Container(...)
 container:isContainer()
 ```
+> **Added in version:** 1.0
+
+***
+
+<a name="addItem{itemId[, count/subType = 1[, index = INDEX_WHEREEVER[, flags = 0]]]}"/>
+###### addItem(itemId[, count/subType = 1[, index = INDEX_WHEREEVER[, flags = 0]]])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_count/subType_ - _(optional, default: 1)_</li><li>_index_ - _(optional, default: INDEX_WHEREEVER)_</li><li>_flags_ - _(optional, default: 0)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local container = Container(...)
+container:addItem(2400, 1, INDEX_WHEREEVER, 0)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
+
+***
+
+<a name="addItemEx{item[, index = INDEX_WHEREEVER[, flags = 0]]}"/>
+###### addItemEx(item[, index = INDEX_WHEREEVER[, flags = 0]])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_item_ - _No description_</li><li>_index_ - _(optional, default: INDEX_WHEREEVER)_</li><li>_flags_ - _(optional, default: 0)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local container = Container(...)
+container:addItemEx(some_userdata, INDEX_WHEREEVER, 0)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getItem{index}"/>
+###### getItem(index)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_index_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local container = Container(...)
+container:getItem(some_id)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getItemHoldingCount{}"/>
+###### getItemHoldingCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local container = Container(...)
+container:getItemHoldingCount()
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getEmptySlots{[recursive = false]}"/>
+###### getEmptySlots([recursive = false])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_recursive_ - _(optional, default: false)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local container = Container(...)
+container:getEmptySlots(false)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getSize{}"/>
+###### getSize()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local container = Container(...)
+container:getSize()
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getCapacity{}"/>
+###### getCapacity()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local container = Container(...)
+container:getCapacity()
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getItemCountById{itemId[, subType = -1]}"/>
+###### getItemCountById(itemId[, subType = -1])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_subType_ - _(optional, default: -1)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local container = Container(...)
+container:getItemCountById(2400, -1)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="hasItem{item}"/>
+###### hasItem(item)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_item_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local container = Container(...)
+container:hasItem(some_userdata)
+```
+> **Added in version:** 1.0
