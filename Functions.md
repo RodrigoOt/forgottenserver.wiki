@@ -85,9 +85,11 @@ end
 > **Returns:** The tile created or the previous existing one. (userdata)  
 > **Example:** 
 ```Lua
--- This may possibly not create the npc.
 local tile = Game.createTile(100, 100, 7)
-tile:
+local ground = tile:getGround()
+if ground then
+	print(ground:getName())
+end
 ```
 > **Added in version:** 1.0
 
@@ -100,9 +102,11 @@ tile:
 > **Returns:** The tile created or the previous existing one. (userdata)  
 > **Example:** 
 ```Lua
--- This may possibly not create the npc.
-local tile = Game.createTile(100, 100, 7)
-tile:
+local tile = Game.createTile(Position(100, 100, 7))
+local ground = tile:getGround()
+if ground then
+	print(ground:getName())
+end
 ```
 > **Added in version:** 1.0
 
