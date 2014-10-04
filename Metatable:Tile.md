@@ -1,471 +1,408 @@
 No description available at the moment.
 ###Available methods:
-[getBottomCreature()](#getBottomCreature)  
-[getBottomVisibleCreature()](#getBottomVisibleCreature)  
-[getCreatureCount()](#getCreatureCount)  
-[getCreatures()](#getCreatures)  
-[getDownItemCount()](#getDownItemCount)  
-[getFieldItem()](#getFieldItem)  
-[getGround()](#getGround)  
-[getHouse()](#getHouse)  
-[getItemById()](#getItemById)  
-[getItemByTopOrder()](#getItemByTopOrder)  
-[getItemByType()](#getItemByType)  
-[getItemCount()](#getItemCount)  
-[getItemCountById()](#getItemCountById)  
-[getItems()](#getItems)  
-[getPosition()](#getPosition)  
-[getThing()](#getThing)  
-[getThingCount()](#getThingCount)  
-[getTopCreature()](#getTopCreature)  
-[getTopDownItem()](#getTopDownItem)  
-[getTopItemCount()](#getTopItemCount)  
-[getTopTopItem()](#getTopTopItem)  
-[getTopVisibleCreature()](#getTopVisibleCreature)  
-[getTopVisibleThing()](#getTopVisibleThing)  
-[hasFlag()](#hasFlag)  
-[hasProperty()](#hasProperty)  
-[queryAdd()](#queryAdd)  
+[getBottomCreature()](#getBottomCreature{})  
+[getBottomVisibleCreature(creature)](#getBottomVisibleCreature{creature})  
+[getCreatureCount()](#getCreatureCount{})  
+[getCreatures()](#getCreatures{})  
+[getDownItemCount()](#getDownItemCount{})  
+[getFieldItem()](#getFieldItem{})  
+[getGround()](#getGround{})  
+[getHouse()](#getHouse{})  
+[getItemById(itemId[, subType = -1])](#getItemById{itemId[, subType = -1]})  
+[getItemByTopOrder(topOrder)](#getItemByTopOrder{topOrder})  
+[getItemByType(itemType)](#getItemByType{itemType})  
+[getItemCount()](#getItemCount{})  
+[getItemCountById(itemId[, subType = -1])](#getItemCountById{itemId[, subType = -1]})  
+[getItems()](#getItems{})  
+[getPosition()](#getPosition{})  
+[getThing(index)](#getThing{index})  
+[getThingCount()](#getThingCount{})  
+[getThingIndex(thing)](#getThingIndex{thing})  
+[getTopCreature()](#getTopCreature{})  
+[getTopDownItem()](#getTopDownItem{})  
+[getTopItemCount()](#getTopItemCount{})  
+[getTopTopItem()](#getTopTopItem{})  
+[getTopVisibleCreature(creature)](#getTopVisibleCreature{creature})  
+[getTopVisibleThing(creature)](#getTopVisibleThing{creature})  
+[hasFlag(flag)](#hasFlag{flag})  
+[hasProperty(property[, item])](#hasProperty{property[, item]})  
+[queryAdd(thing[, flags])](#queryAdd{thing[, flags]})  
 
 
 ***
 
-<a name="getBottomCreature"/>
+<a name="getBottomCreature{}"/>
 ###### getBottomCreature()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getBottomCreature()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getBottomVisibleCreature"/>
-###### getBottomVisibleCreature()
+<a name="getBottomVisibleCreature{creature}"/>
+###### getBottomVisibleCreature(creature)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
-tile:getBottomVisibleCreature()
+tile:getBottomVisibleCreature(some_userdata)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getCreatureCount"/>
+<a name="getCreatureCount{}"/>
 ###### getCreatureCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getCreatureCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getCreatures"/>
+<a name="getCreatures{}"/>
 ###### getCreatures()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getCreatures()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDownItemCount"/>
+<a name="getDownItemCount{}"/>
 ###### getDownItemCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getDownItemCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getFieldItem"/>
+<a name="getFieldItem{}"/>
 ###### getFieldItem()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getFieldItem()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getGround"/>
+<a name="getGround{}"/>
 ###### getGround()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getGround()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getHouse"/>
+<a name="getHouse{}"/>
 ###### getHouse()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getHouse()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getItemById"/>
-###### getItemById()
+<a name="getItemById{itemId[, subType = -1]}"/>
+###### getItemById(itemId[, subType = -1])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_subType_ - _(optional, default: -1)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
-tile:getItemById()
+tile:getItemById(2400, -1)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getItemByTopOrder"/>
-###### getItemByTopOrder()
+<a name="getItemByTopOrder{topOrder}"/>
+###### getItemByTopOrder(topOrder)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_topOrder_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
-tile:getItemByTopOrder()
+tile:getItemByTopOrder(unknown)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getItemByType"/>
-###### getItemByType()
+<a name="getItemByType{itemType}"/>
+###### getItemByType(itemType)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_itemType_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
-tile:getItemByType()
+tile:getItemByType(ITEM_TYPE_TELEPORT)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getItemCount"/>
+<a name="getItemCount{}"/>
 ###### getItemCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getItemCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getItemCountById"/>
-###### getItemCountById()
+<a name="getItemCountById{itemId[, subType = -1]}"/>
+###### getItemCountById(itemId[, subType = -1])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_itemId_ - _No description_</li><li>_subType_ - _(optional, default: -1)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
-tile:getItemCountById()
+tile:getItemCountById(2400, -1)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getItems"/>
+<a name="getItems{}"/>
 ###### getItems()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getItems()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getPosition"/>
+<a name="getPosition{}"/>
 ###### getPosition()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getPosition()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getThing"/>
-###### getThing()
+<a name="getThing{index}"/>
+###### getThing(index)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_index_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
-tile:getThing()
+tile:getThing(some_id)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getThingCount"/>
+<a name="getThingCount{}"/>
 ###### getThingCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getThingCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTopCreature"/>
+<a name="getThingIndex{thing}"/>
+###### getThingIndex(thing)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_thing_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local tile = Tile(...)
+tile:getThingIndex(userdata_or_id)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="getTopCreature{}"/>
 ###### getTopCreature()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getTopCreature()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTopDownItem"/>
+<a name="getTopDownItem{}"/>
 ###### getTopDownItem()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getTopDownItem()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTopItemCount"/>
+<a name="getTopItemCount{}"/>
 ###### getTopItemCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getTopItemCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTopTopItem"/>
+<a name="getTopTopItem{}"/>
 ###### getTopTopItem()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local tile = Tile(...)
 tile:getTopTopItem()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTopVisibleCreature"/>
-###### getTopVisibleCreature()
-```Lua
-local tile = Tile(...)
-tile:getTopVisibleCreature()
-```
+<a name="getTopVisibleCreature{creature}"/>
+###### getTopVisibleCreature(creature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local tile = Tile(...)
+tile:getTopVisibleCreature(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTopVisibleThing"/>
-###### getTopVisibleThing()
-```Lua
-local tile = Tile(...)
-tile:getTopVisibleThing()
-```
+<a name="getTopVisibleThing{creature}"/>
+###### getTopVisibleThing(creature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local tile = Tile(...)
+tile:getTopVisibleThing(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="hasFlag"/>
-###### hasFlag()
-```Lua
-local tile = Tile(...)
-tile:hasFlag()
-```
+<a name="hasFlag{flag}"/>
+###### hasFlag(flag)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_flag_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local tile = Tile(...)
+tile:hasFlag(unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="hasProperty"/>
-###### hasProperty()
-```Lua
-local tile = Tile(...)
-tile:hasProperty()
-```
+<a name="hasProperty{property[, item]}"/>
+###### hasProperty(property[, item])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_property_ - _No description_</li><li>_item_ - _(optional)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local tile = Tile(...)
+tile:hasProperty(unknown, nil)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="queryAdd"/>
-###### queryAdd()
-```Lua
-local tile = Tile(...)
-tile:queryAdd()
-```
+<a name="queryAdd{thing[, flags]}"/>
+###### queryAdd(thing[, flags])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_thing_ - _No description_</li><li>_flags_ - _(optional)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local tile = Tile(...)
+tile:queryAdd(userdata_or_id, nil)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
