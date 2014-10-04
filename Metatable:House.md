@@ -1,273 +1,228 @@
 No description available at the moment.
 ###Available methods:
-[getAccessList()](#getAccessList)  
-[getBedCount()](#getBedCount)  
-[getBeds()](#getBeds)  
-[getDoorCount()](#getDoorCount)  
-[getDoors()](#getDoors)  
-[getExitPosition()](#getExitPosition)  
-[getId()](#getId)  
-[getName()](#getName)  
-[getOwnerGuid()](#getOwnerGuid)  
-[getRent()](#getRent)  
-[getTileCount()](#getTileCount)  
-[getTiles()](#getTiles)  
-[getTown()](#getTown)  
-[setAccessList()](#setAccessList)  
-[setOwnerGuid()](#setOwnerGuid)  
+[getAccessList(listId)](#getAccessList{listId})  
+[getBedCount()](#getBedCount{})  
+[getBeds()](#getBeds{})  
+[getDoorCount()](#getDoorCount{})  
+[getDoors()](#getDoors{})  
+[getExitPosition()](#getExitPosition{})  
+[getId()](#getId{})  
+[getName()](#getName{})  
+[getOwnerGuid()](#getOwnerGuid{})  
+[getRent()](#getRent{})  
+[getTileCount()](#getTileCount{})  
+[getTiles()](#getTiles{})  
+[getTown()](#getTown{})  
+[setAccessList(listId, list)](#setAccessList{listId, list})  
+[setOwnerGuid(guid[, updateDatabase = true])](#setOwnerGuid{guid[, updateDatabase = true]})  
 
 
 ***
 
-<a name="getAccessList"/>
-###### getAccessList()
-```Lua
-local house = House(...)
-house:getAccessList()
-```
+<a name="getAccessList{listId}"/>
+###### getAccessList(listId)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_listId_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local house = House(...)
+house:getAccessList(GUEST_LIST)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getBedCount"/>
+<a name="getBedCount{}"/>
 ###### getBedCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getBedCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getBeds"/>
+<a name="getBeds{}"/>
 ###### getBeds()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getBeds()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDoorCount"/>
+<a name="getDoorCount{}"/>
 ###### getDoorCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getDoorCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDoors"/>
+<a name="getDoors{}"/>
 ###### getDoors()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getDoors()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getExitPosition"/>
+<a name="getExitPosition{}"/>
 ###### getExitPosition()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getExitPosition()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getId"/>
+<a name="getId{}"/>
 ###### getId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getId()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getName"/>
+<a name="getName{}"/>
 ###### getName()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getName()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getOwnerGuid"/>
+<a name="getOwnerGuid{}"/>
 ###### getOwnerGuid()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getOwnerGuid()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getRent"/>
+<a name="getRent{}"/>
 ###### getRent()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getRent()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTileCount"/>
+<a name="getTileCount{}"/>
 ###### getTileCount()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getTileCount()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTiles"/>
+<a name="getTiles{}"/>
 ###### getTiles()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getTiles()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTown"/>
+<a name="getTown{}"/>
 ###### getTown()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local house = House(...)
 house:getTown()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setAccessList"/>
-###### setAccessList()
-```Lua
-local house = House(...)
-house:setAccessList()
-```
+<a name="setAccessList{listId, list}"/>
+###### setAccessList(listId, list)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_listId_ - _No description_</li><li>_list_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local house = House(...)
+house:setAccessList(GUEST_LIST, house_name_list)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setOwnerGuid"/>
-###### setOwnerGuid()
-```Lua
-local house = House(...)
-house:setOwnerGuid()
-```
+<a name="setOwnerGuid{guid[, updateDatabase = true]}"/>
+###### setOwnerGuid(guid[, updateDatabase = true])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_guid_ - _No description_</li><li>_updateDatabase_ - _(optional, default: true)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local house = House(...)
+house:setOwnerGuid(unknown, true)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
