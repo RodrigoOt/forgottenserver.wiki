@@ -7,922 +7,769 @@ local creature = Creature(uid)
 local creature = Creature(name)
 ```
 ###Available methods:
-[addCondition()](#addCondition)  
-[addHealth()](#addHealth)  
-[addMana()](#addMana)  
-[canSee()](#canSee)  
-[canSeeCreature()](#canSeeCreature)  
-[changeSpeed()](#changeSpeed)  
-[getBaseSpeed()](#getBaseSpeed)  
-[getCondition()](#getCondition)  
-[getDamageMap()](#getDamageMap)  
-[getDescription()](#getDescription)  
-[getDirection()](#getDirection)  
-[getFollowCreature()](#getFollowCreature)  
-[getHealth()](#getHealth)  
-[getId()](#getId)  
-[getLight()](#getLight)  
-[getMana()](#getMana)  
-[getMaster()](#getMaster)  
-[getMaxHealth()](#getMaxHealth)  
-[getMaxMana()](#getMaxMana)  
-[getName()](#getName)  
-[getOutfit()](#getOutfit)  
-[getParent()](#getParent)  
-[getPathTo()](#getPathTo)  
-[getPosition()](#getPosition)  
-[getSpeed()](#getSpeed)  
-[getSummons()](#getSummons)  
-[getTarget()](#getTarget)  
-[getTile()](#getTile)  
-[isCreature()](#isCreature)  
-[isHealthHidden()](#isHealthHidden)  
-[isInGhostMode()](#isInGhostMode)  
-[isItem()](#isItem)  
-[isMonster()](#isMonster)  
-[isNpc()](#isNpc)  
-[isPlayer()](#isPlayer)  
-[isRemoved()](#isRemoved)  
-[registerEvent()](#registerEvent)  
-[remove()](#remove)  
-[removeCondition()](#removeCondition)  
-[say()](#say)  
-[setDirection()](#setDirection)  
-[setDropLoot()](#setDropLoot)  
-[setFollowCreature()](#setFollowCreature)  
-[setHiddenHealth()](#setHiddenHealth)  
-[setLight()](#setLight)  
-[setMaster()](#setMaster)  
-[setMaxHealth()](#setMaxHealth)  
-[setOutfit()](#setOutfit)  
-[setTarget()](#setTarget)  
-[teleportTo()](#teleportTo)  
-[unregisterEvent()](#unregisterEvent)  
+[addCondition(condition[, force = false])](#addCondition{condition[, force = false]})  
+[addHealth(healthChange)](#addHealth{healthChange})  
+[addMana(manaChange[, animationOnLoss = false])](#addMana{manaChange[, animationOnLoss = false]})  
+[canSee(position)](#canSee{position})  
+[canSeeCreature(creature)](#canSeeCreature{creature})  
+[changeSpeed(delta)](#changeSpeed{delta})  
+[getBaseSpeed()](#getBaseSpeed{})  
+[getCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0]])](#getCondition{conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0]]})  
+[getDamageMap()](#getDamageMap{})  
+[getDescription(distance)](#getDescription{distance})  
+[getDirection()](#getDirection{})  
+[getFollowCreature()](#getFollowCreature{})  
+[getHealth()](#getHealth{})  
+[getId()](#getId{})  
+[getLight()](#getLight{})  
+[getMana()](#getMana{})  
+[getMaster()](#getMaster{})  
+[getMaxHealth()](#getMaxHealth{})  
+[getMaxMana()](#getMaxMana{})  
+[getName()](#getName{})  
+[getOutfit()](#getOutfit{})  
+[getParent()](#getParent{})  
+[getPathTo(pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]])](#getPathTo{pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]]})  
+[getPosition()](#getPosition{})  
+[getSpeed()](#getSpeed{})  
+[getSummons()](#getSummons{})  
+[getTarget()](#getTarget{})  
+[getTile()](#getTile{})  
+[isCreature()](#isCreature{})  
+[isHealthHidden()](#isHealthHidden{})  
+[isInGhostMode()](#isInGhostMode{})  
+[isItem()](#isItem{})  
+[isMonster()](#isMonster{})  
+[isNpc()](#isNpc{})  
+[isPlayer()](#isPlayer{})  
+[isRemoved()](#isRemoved{})  
+[registerEvent(name)](#registerEvent{name})  
+[remove()](#remove{})  
+[removeCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]])](#removeCondition{conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]]})  
+[say(text, type[, ghost = false[, target = nil[, position]]])](#say{text, type[, ghost = false[, target = nil[, position]]]})  
+[setDirection(direction)](#setDirection{direction})  
+[setDropLoot(doDrop)](#setDropLoot{doDrop})  
+[setFollowCreature(followedCreature)](#setFollowCreature{followedCreature})  
+[setHiddenHealth(hide)](#setHiddenHealth{hide})  
+[setLight(color, level)](#setLight{color, level})  
+[setMaster(master)](#setMaster{master})  
+[setMaxHealth(maxHealth)](#setMaxHealth{maxHealth})  
+[setOutfit(outfit)](#setOutfit{outfit})  
+[setTarget(target)](#setTarget{target})  
+[teleportTo(position[, pushMovement = false])](#teleportTo{position[, pushMovement = false]})  
+[unregisterEvent(name)](#unregisterEvent{name})  
 
 
 ***
 
-<a name="addCondition"/>
-###### addCondition()
-```Lua
-local creature = Creature(...)
-creature:addCondition()
-```
+<a name="addCondition{condition[, force = false]}"/>
+###### addCondition(condition[, force = false])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_condition_ - _No description_</li><li>_force_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:addCondition(some_userdata, false)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addHealth"/>
-###### addHealth()
-```Lua
-local creature = Creature(...)
-creature:addHealth()
-```
+<a name="addHealth{healthChange}"/>
+###### addHealth(healthChange)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_healthChange_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:addHealth(1)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="addMana"/>
-###### addMana()
-```Lua
-local creature = Creature(...)
-creature:addMana()
-```
+<a name="addMana{manaChange[, animationOnLoss = false]}"/>
+###### addMana(manaChange[, animationOnLoss = false])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_manaChange_ - _No description_</li><li>_animationOnLoss_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:addMana(1, false)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="canSee"/>
-###### canSee()
-```Lua
-local creature = Creature(...)
-creature:canSee()
-```
+<a name="canSee{position}"/>
+###### canSee(position)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_position_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:canSee(Position())
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="canSeeCreature"/>
-###### canSeeCreature()
-```Lua
-local creature = Creature(...)
-creature:canSeeCreature()
-```
+<a name="canSeeCreature{creature}"/>
+###### canSeeCreature(creature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_creature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:canSeeCreature(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="changeSpeed"/>
-###### changeSpeed()
-```Lua
-local creature = Creature(...)
-creature:changeSpeed()
-```
+<a name="changeSpeed{delta}"/>
+###### changeSpeed(delta)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_delta_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:changeSpeed(unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getBaseSpeed"/>
+<a name="getBaseSpeed{}"/>
 ###### getBaseSpeed()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getBaseSpeed()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getCondition"/>
-###### getCondition()
+<a name="getCondition{conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0]]}"/>
+###### getCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0]])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_conditionType_ - _No description_</li><li>_conditionId_ - _(optional, default: CONDITIONID_COMBAT)_</li><li>_subId_ - _(optional, default: 0)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
-creature:getCondition()
+creature:getCondition(CONDITION_POISON, CONDITIONID_COMBAT, 0)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDamageMap"/>
+<a name="getDamageMap{}"/>
 ###### getDamageMap()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getDamageMap()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDescription"/>
-###### getDescription()
+<a name="getDescription{distance}"/>
+###### getDescription(distance)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_distance_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
-creature:getDescription()
+creature:getDescription(1)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getDirection"/>
+<a name="getDirection{}"/>
 ###### getDirection()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getDirection()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getFollowCreature"/>
+<a name="getFollowCreature{}"/>
 ###### getFollowCreature()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getFollowCreature()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getHealth"/>
+<a name="getHealth{}"/>
 ###### getHealth()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getHealth()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getId"/>
+<a name="getId{}"/>
 ###### getId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getId()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getLight"/>
+<a name="getLight{}"/>
 ###### getLight()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getLight()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getMana"/>
+<a name="getMana{}"/>
 ###### getMana()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getMana()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getMaster"/>
+<a name="getMaster{}"/>
 ###### getMaster()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getMaster()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getMaxHealth"/>
+<a name="getMaxHealth{}"/>
 ###### getMaxHealth()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getMaxHealth()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getMaxMana"/>
+<a name="getMaxMana{}"/>
 ###### getMaxMana()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getMaxMana()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getName"/>
+<a name="getName{}"/>
 ###### getName()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getName()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getOutfit"/>
+<a name="getOutfit{}"/>
 ###### getOutfit()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getOutfit()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getParent"/>
+<a name="getParent{}"/>
 ###### getParent()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getParent()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getPathTo"/>
-###### getPathTo()
+<a name="getPathTo{pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]]}"/>
+###### getPathTo(pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_pos_ - _No description_</li><li>_minTargetDist_ - _(optional, default: 0)_</li><li>_maxTargetDist_ - _(optional, default: 1)_</li><li>_fullPathSearch_ - _(optional, default: true)_</li><li>_clearSight_ - _(optional, default: true)_</li><li>_maxSearchDist_ - _(optional, default: 0)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
-creature:getPathTo()
+creature:getPathTo(Position(), 0, 1, true, true, 0)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getPosition"/>
+<a name="getPosition{}"/>
 ###### getPosition()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getPosition()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getSpeed"/>
+<a name="getSpeed{}"/>
 ###### getSpeed()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getSpeed()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getSummons"/>
+<a name="getSummons{}"/>
 ###### getSummons()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getSummons()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTarget"/>
+<a name="getTarget{}"/>
 ###### getTarget()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getTarget()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="getTile"/>
+<a name="getTile{}"/>
 ###### getTile()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:getTile()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isCreature"/>
+<a name="isCreature{}"/>
 ###### isCreature()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:isCreature()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isHealthHidden"/>
+<a name="isHealthHidden{}"/>
 ###### isHealthHidden()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:isHealthHidden()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isInGhostMode"/>
+<a name="isInGhostMode{}"/>
 ###### isInGhostMode()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:isInGhostMode()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isItem"/>
+<a name="isItem{}"/>
 ###### isItem()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:isItem()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isMonster"/>
+<a name="isMonster{}"/>
 ###### isMonster()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:isMonster()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isNpc"/>
+<a name="isNpc{}"/>
 ###### isNpc()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:isNpc()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isPlayer"/>
+<a name="isPlayer{}"/>
 ###### isPlayer()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:isPlayer()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isRemoved"/>
+<a name="isRemoved{}"/>
 ###### isRemoved()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:isRemoved()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="registerEvent"/>
-###### registerEvent()
+<a name="registerEvent{name}"/>
+###### registerEvent(name)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_name_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
-creature:registerEvent()
+creature:registerEvent(some_name)
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="remove"/>
+<a name="remove{}"/>
 ###### remove()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local creature = Creature(...)
 creature:remove()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="removeCondition"/>
-###### removeCondition()
-```Lua
-local creature = Creature(...)
-creature:removeCondition()
-```
+<a name="removeCondition{conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]]}"/>
+###### removeCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_conditionType_ - _No description_</li><li>_conditionId_ - _(optional, default: CONDITIONID_COMBAT)_</li><li>_subId_ - _(optional, default: 0)_</li><li>_force_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:removeCondition(CONDITION_POISON, CONDITIONID_COMBAT, 0, false)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="say"/>
-###### say()
-```Lua
-local creature = Creature(...)
-creature:say(text, type[, ghost = false[, target = nullptr[, position]]])
-```
+<a name="say{text, type[, ghost = false[, target = nil[, position]]]}"/>
+###### say(text, type[, ghost = false[, target = nil[, position]]])
 > **Description:** Test description  
-> **Parameters:** <ul><li>_text_ - _Text shown to others._</li><li>_type_ - _Type of text that is shown._</li><li>_ghost_ - _(optional, default = false)_</li><li>_target_ - _(optional, default = nullptr)_</li><li>_position_ - _(optional)_</li></ul>
+> **Parameters:** <ul><li>_text_ - _Text shown to others._</li><li>_type_ - _Type of text that is shown._</li><li>_ghost_ - _(optional, default: false)_</li><li>_target_ - _(optional, default: nullptr)_</li><li>_position_ - _(optional)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:say(any_string, TALKTYPE_SAY, false, nil, nil)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setDirection"/>
-###### setDirection()
-```Lua
-local creature = Creature(...)
-creature:setDirection()
-```
+<a name="setDirection{direction}"/>
+###### setDirection(direction)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_direction_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:setDirection(NORTH)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setDropLoot"/>
-###### setDropLoot()
-```Lua
-local creature = Creature(...)
-creature:setDropLoot()
-```
+<a name="setDropLoot{doDrop}"/>
+###### setDropLoot(doDrop)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_doDrop_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:setDropLoot(unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setFollowCreature"/>
-###### setFollowCreature()
-```Lua
-local creature = Creature(...)
-creature:setFollowCreature()
-```
+<a name="setFollowCreature{followedCreature}"/>
+###### setFollowCreature(followedCreature)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_followedCreature_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:setFollowCreature(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setHiddenHealth"/>
-###### setHiddenHealth()
-```Lua
-local creature = Creature(...)
-creature:setHiddenHealth()
-```
+<a name="setHiddenHealth{hide}"/>
+###### setHiddenHealth(hide)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_hide_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:setHiddenHealth(unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setLight"/>
-###### setLight()
-```Lua
-local creature = Creature(...)
-creature:setLight()
-```
+<a name="setLight{color, level}"/>
+###### setLight(color, level)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_color_ - _No description_</li><li>_level_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:setLight(0xD7, LIGHT_LEVEL_DAY)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setMaster"/>
-###### setMaster()
-```Lua
-local creature = Creature(...)
-creature:setMaster()
-```
+<a name="setMaster{master}"/>
+###### setMaster(master)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_master_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:setMaster(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setMaxHealth"/>
-###### setMaxHealth()
-```Lua
-local creature = Creature(...)
-creature:setMaxHealth()
-```
+<a name="setMaxHealth{maxHealth}"/>
+###### setMaxHealth(maxHealth)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_maxHealth_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:setMaxHealth(185)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setOutfit"/>
-###### setOutfit()
-```Lua
-local creature = Creature(...)
-creature:setOutfit()
-```
+<a name="setOutfit{outfit}"/>
+###### setOutfit(outfit)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_outfit_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:setOutfit(unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setTarget"/>
-###### setTarget()
-```Lua
-local creature = Creature(...)
-creature:setTarget()
-```
+<a name="setTarget{target}"/>
+###### setTarget(target)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_target_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:setTarget(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="teleportTo"/>
-###### teleportTo()
-```Lua
-local creature = Creature(...)
-creature:teleportTo()
-```
+<a name="teleportTo{position[, pushMovement = false]}"/>
+###### teleportTo(position[, pushMovement = false])
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_position_ - _No description_</li><li>_pushMovement_ - _(optional, default: false)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:teleportTo(Position(), false)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="unregisterEvent"/>
-###### unregisterEvent()
-```Lua
-local creature = Creature(...)
-creature:unregisterEvent()
-```
+<a name="unregisterEvent{name}"/>
+###### unregisterEvent(name)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_name_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local creature = Creature(...)
+creature:unregisterEvent(some_name)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
