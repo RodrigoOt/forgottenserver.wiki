@@ -1,10 +1,38 @@
 No description available at the moment.
 ###Available methods:
+[getDistance(positionEx)](#getDistance{positionEx})  
+[isSightClear(positionEx[, sameFloor = true])](#isSightClear{positionEx[, sameFloor = true]})  
 [sendDistanceEffect(positionEx, distanceEffect[, player = nil])](#sendDistanceEffect{positionEx, distanceEffect[, player = nil]})  
 [sendMagicEffect(magicEffect[, player = nil])](#sendMagicEffect{magicEffect[, player = nil]})  
-[isSightClear(positionEx[, sameFloor = true])](#isSightClear{positionEx[, sameFloor = true]})  
-[getDistance(positionEx)](#getDistance{positionEx})  
 
+
+***
+
+<a name="getDistance{positionEx}"/>
+###### getDistance(positionEx)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_positionEx_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local position = Position(...)
+position:getDistance(Position())
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="isSightClear{positionEx[, sameFloor = true]}"/>
+###### isSightClear(positionEx[, sameFloor = true])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_positionEx_ - _No description_</li><li>_sameFloor_ - _(optional, default: true)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local position = Position(...)
+position:isSightClear(Position(), true)
+```
+> **Added in version:** 1.0
 
 ***
 
@@ -31,33 +59,5 @@ position:sendDistanceEffect(Position(), CONST_ANI_ARROW, nil)
 ```Lua
 local position = Position(...)
 position:sendMagicEffect(CONST_ME_POFF, nil)
-```
-> **Added in version:** 1.0
-
-***
-
-<a name="isSightClear{positionEx[, sameFloor = true]}"/>
-###### isSightClear(positionEx[, sameFloor = true])
-> **Description:** N/A  
-> **Parameters:** <ul><li>_positionEx_ - _No description_</li><li>_sameFloor_ - _(optional, default: true)_</li></ul>
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local position = Position(...)
-position:isSightClear(Position(), true)
-```
-> **Added in version:** 1.0
-
-***
-
-<a name="getDistance{positionEx}"/>
-###### getDistance(positionEx)
-> **Description:** N/A  
-> **Parameters:** <ul><li>_positionEx_ - _No description_</li></ul>
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local position = Position(...)
-position:getDistance(Position())
 ```
 > **Added in version:** 1.0
