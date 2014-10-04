@@ -1,57 +1,48 @@
 No description available at the moment.
 ###Available methods:
-[getDestination()](#getDestination)  
-[isTeleport()](#isTeleport)  
-[setDestination()](#setDestination)  
+[getDestination()](#getDestination{})  
+[isTeleport()](#isTeleport{})  
+[setDestination(position)](#setDestination{position})  
 
 
 ***
 
-<a name="getDestination"/>
+<a name="getDestination{}"/>
 ###### getDestination()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local teleport = Teleport(...)
 teleport:getDestination()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="isTeleport"/>
+<a name="isTeleport{}"/>
 ###### isTeleport()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
 ```Lua
 local teleport = Teleport(...)
 teleport:isTeleport()
 ```
-> **Description:** N/A  
-> **Parameters:** N/A  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-N/A  
-```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setDestination"/>
-###### setDestination()
-```Lua
-local teleport = Teleport(...)
-teleport:setDestination()
-```
+<a name="setDestination{position}"/>
+###### setDestination(position)
 > **Description:** N/A  
-> **Parameters:** N/A  
+> **Parameters:** <ul><li>_position_ - _No description_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local teleport = Teleport(...)
+teleport:setDestination(Position())
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
