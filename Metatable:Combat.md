@@ -1,129 +1,108 @@
 No description available at the moment.
 ###Available methods:
-[execute(creature, variant)](#execute)  
-[setArea(area)](#setArea)  
-[setCallback(key, function)](#setCallback)  
-[setCondition(condition)](#setCondition)  
-[setFormula(type, mina, minb, maxa, maxb)](#setFormula)  
-[setOrigin(origin)](#setOrigin)  
-[setParameter(key, value)](#setParameter)  
+[setOrigin(origin)](#setOrigin{origin})  
+[execute(creature, variant)](#execute{creature, variant})  
+[setCondition(condition)](#setCondition{condition})  
+[setCallback(key, function)](#setCallback{key, function})  
+[setParameter(key, value)](#setParameter{key, value})  
+[setFormula(type, mina, minb, maxa, maxb)](#setFormula{type, mina, minb, maxa, maxb})  
+[setArea(area)](#setArea{area})  
 
 
 ***
 
-<a name="execute"/>
-###### execute()
-```Lua
-local combat = Combat()
-combat:execute(creature, variant)
-```
+<a name="setOrigin{origin}"/>
+###### setOrigin(origin)
 > **Description:** N/A  
-> **Parameters:** creature, variant  
-> **Returns:** boolean  
+> **Parameters:** <ul><li>_origin_ - _No description_</li></ul>
+> **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local combat = Combat(...)
+combat:setOrigin(ORIGIN_MELEE)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setArea"/>
-###### setArea()
-```Lua
-local combat = Combat()
-combat:setArea(area)
-```
+<a name="execute{creature, variant}"/>
+###### execute(creature, variant)
 > **Description:** N/A  
-> **Parameters:** area  
-> **Returns:** boolean (true)  
+> **Parameters:** <ul><li>_creature_ - _No description_</li><li>_variant_ - _No description_</li></ul>
+> **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local combat = Combat(...)
+combat:execute(some_userdata, Variant(0))
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setCallback"/>
-###### setCallback()
-```Lua
-local combat = Combat()
-combat:setCallback(key, function)
-```
+<a name="setCondition{condition}"/>
+###### setCondition(condition)
 > **Description:** N/A  
-> **Parameters:** key, function  
-> **Returns:** boolean  
+> **Parameters:** <ul><li>_condition_ - _No description_</li></ul>
+> **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local combat = Combat(...)
+combat:setCondition(some_userdata)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setCondition"/>
-###### setCondition()
-```Lua
-local combat = Combat()
-combat:setCondition(condition)
-```
+<a name="setCallback{key, function}"/>
+###### setCallback(key, function)
 > **Description:** N/A  
-> **Parameters:** condition  
-> **Returns:** boolean (true)  
+> **Parameters:** <ul><li>_key_ - _No description_</li><li>_function_ - _No description_</li></ul>
+> **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local combat = Combat(...)
+combat:setCallback(unknown, unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setFormula"/>
-###### setFormula()
-```Lua
-local combat = Combat()
-combat:setFormula(type, mina, minb, maxa, maxb)
-```
+<a name="setParameter{key, value}"/>
+###### setParameter(key, value)
 > **Description:** N/A  
-> **Parameters:** type, mina, minb, maxa, maxb  
-> **Returns:** boolean (true)  
+> **Parameters:** <ul><li>_key_ - _No description_</li><li>_value_ - _No description_</li></ul>
+> **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local combat = Combat(...)
+combat:setParameter(unknown, unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setOrigin"/>
-###### setOrigin()
-```Lua
-local combat = Combat()
-combat:setOrigin(origin)
-```
+<a name="setFormula{type, mina, minb, maxa, maxb}"/>
+###### setFormula(type, mina, minb, maxa, maxb)
 > **Description:** N/A  
-> **Parameters:** origin  
-> **Returns:** boolean (true)  
+> **Parameters:** <ul><li>_type_ - _No description_</li><li>_mina_ - _No description_</li><li>_minb_ - _No description_</li><li>_maxa_ - _No description_</li><li>_maxb_ - _No description_</li></ul>
+> **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local combat = Combat(...)
+combat:setFormula(unknown, 0, 0, 1, 1)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
 
 ***
 
-<a name="setParameter"/>
-###### setParameter()
-```Lua
-local combat = Combat()
-combat:setParameter(key, value)
-```
+<a name="setArea{area}"/>
+###### setArea(area)
 > **Description:** N/A  
-> **Parameters:** key, value  
-> **Returns:** boolean (true if the value was set, false if there's no such combat key)  
+> **Parameters:** <ul><li>_area_ - _No description_</li></ul>
+> **Returns:** N/A  
 > **Example:** 
 ```Lua
-N/A  
+local combat = Combat(...)
+combat:setArea(unknown)
 ```
-Added in version: 1.0
+> **Added in version:** 1.0
