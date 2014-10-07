@@ -1,8 +1,6 @@
 No description available at the moment.
 ###Available methods:
 [addDamage(rounds, time, value)](#addDamage{rounds, time, value})  
-[addOutfit(outfit)](#addOutfit{outfit})  
-[addOutfit(lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]])](#addOutfit{lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]]})  
 [clone()](#clone{})  
 [getEndTime()](#getEndTime{})  
 [getIcons()](#getIcons{})  
@@ -11,6 +9,8 @@ No description available at the moment.
 [getTicks()](#getTicks{})  
 [getType()](#getType{})  
 [setFormula(mina, minb, maxa, maxb)](#setFormula{mina, minb, maxa, maxb})  
+[setOutfit(outfit)](#setOutfit{outfit})  
+[setOutfit(lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]])](#setOutfit{lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]]})  
 [setParameter(key, value)](#setParameter{key, value})  
 [setTicks(ticks)](#setTicks{ticks})  
 
@@ -26,34 +26,6 @@ No description available at the moment.
 ```Lua
 local condition = Condition(...)
 condition:addDamage(3, 2, 5)
-```
-> **Added in version:** 1.0
-
-***
-
-<a name="addOutfit{outfit}"/>
-###### addOutfit(outfit)
-> **Description:** N/A  
-> **Parameters:** <ul><li>_outfit_ - _No description_</li></ul>
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local condition = Condition(...)
-condition:addOutfit(unknown)
-```
-> **Added in version:** 1.0
-
-***
-
-<a name="addOutfit{lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]]}"/>
-###### addOutfit(lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]])
-> **Description:** N/A  
-> **Parameters:** <ul><li>_lookTypeEx_ - _No description_</li><li>_lookType_ - _No description_</li><li>_lookHead_ - _No description_</li><li>_lookBody_ - _No description_</li><li>_lookLegs_ - _No description_</li><li>_lookFeet_ - _No description_</li><li>_lookAddons_ - _(optional)_</li><li>_lookMount_ - _(optional)_</li></ul>
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local condition = Condition(...)
-condition:addOutfit(0, 128, 0, 0, 0, 0, nil, nil)
 ```
 > **Added in version:** 1.0
 
@@ -166,6 +138,34 @@ condition:getType()
 ```Lua
 local condition = Condition(...)
 condition:setFormula(0, 0, 1, 1)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="setOutfit{outfit}"/>
+###### setOutfit(outfit)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_outfit_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:setOutfit(unknown)
+```
+> **Added in version:** 1.0
+
+***
+
+<a name="setOutfit{lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]]}"/>
+###### setOutfit(lookTypeEx, lookType, lookHead, lookBody, lookLegs, lookFeet[, lookAddons[, lookMount]])
+> **Description:** N/A  
+> **Parameters:** <ul><li>_lookTypeEx_ - _No description_</li><li>_lookType_ - _No description_</li><li>_lookHead_ - _No description_</li><li>_lookBody_ - _No description_</li><li>_lookLegs_ - _No description_</li><li>_lookFeet_ - _No description_</li><li>_lookAddons_ - _(optional)_</li><li>_lookMount_ - _(optional)_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local condition = Condition(...)
+condition:setOutfit(0, 128, 0, 0, 0, 0, nil, nil)
 ```
 > **Added in version:** 1.0
 
