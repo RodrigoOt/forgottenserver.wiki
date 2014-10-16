@@ -70,7 +70,6 @@
 		* onLookInShop
 		* onMoveItem
 		* onMoveCreature
-		* onTradeRequest
 		* onTurn
 		* onTradeRequest
 		* onTradeAccept
@@ -97,6 +96,7 @@
 	* House
 	* Item
 		* Container
+		* Teleport
 	* ItemType
 	* ModalWindow
 	* MonsterType
