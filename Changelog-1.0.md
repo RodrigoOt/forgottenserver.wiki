@@ -9,6 +9,7 @@
 * Optimized PropWriteStream allocation strategy and significantly decreased amount of heap allocations done during saves
 * Optimized clean map code (~130x speedup)
 * Significantly reduced memory footprint (over 15%)
+* Removed admin protocol
 * Removed exception tracer
 * Removed GUI
 * Removed ingame account manager
