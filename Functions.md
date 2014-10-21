@@ -1,5 +1,4 @@
 
-
 ###Game
 ####Available methods:
 [createItem(itemId, count[, position])](#Game.createItem{itemId, count[, position]})  
@@ -361,6 +360,24 @@ addEvent(print, 1000, "Hello World!")
 -- Creates an event that should print "Hello World!" but it's stopped before that can happen.
 local event = addEvent(print, 1000, "Hello World!")
 stopEvent(event)
+```
+> **Added in version:** 1.0
+
+###os
+####Available methods:
+[mtime()](#os.mtime{})  
+
+
+***
+
+<a name="os.mtime{}"/>
+###### os.mtime()
+> **Description:** Returns the Unix time (epoch) in milliseconds 
+> **Parameters:** None  
+> **Returns:** The Unix time (epoch) in milliseconds  
+> **Example:** 
+```Lua
+print(os.mtime() .. " milliseconds have passed since the Unix epoch")
 ```
 > **Added in version:** 1.0
 
