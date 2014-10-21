@@ -1323,7 +1323,7 @@ player:setBankBalance(100)
 > **Example:** 
 ```Lua
 local player = Player(...)
-player:setCapacity(150)
+player:setCapacity(15000)
 ```
 > **Added in version:** 1.0
 
