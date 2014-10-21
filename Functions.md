@@ -1,4 +1,3 @@
-
 ###Game
 ####Available methods:
 [createItem(itemId, count[, position])](#Game.createItem{itemId, count[, position]})  
@@ -372,7 +371,7 @@ stopEvent(event)
 
 <a name="os.mtime{}"/>
 ###### os.mtime()
-> **Description:** Returns the Unix time (epoch) in milliseconds 
+> **Description:** Returns the Unix time (epoch) in milliseconds  
 > **Parameters:** None  
 > **Returns:** The Unix time (epoch) in milliseconds  
 > **Example:** 
