@@ -19,7 +19,7 @@ No description available at the moment.
 [getTransformEquipId()](#getTransformEquipId{})  
 [getType()](#getType{})  
 [getWeaponType()](#getWeaponType{})  
-[getWeight([count = 1[, precise = true]])](#getWeight{[count = 1[, precise = true]]})  
+[getWeight([count = 1])](#getWeight{[count = 1]})  
 [hasSubType()](#hasSubType{})  
 [isContainer()](#isContainer{})  
 [isCorpse()](#isCorpse{})  
@@ -300,15 +300,15 @@ itemtype:getWeaponType()
 
 ***
 
-<a name="getWeight{[count = 1[, precise = true]]}"/>
-###### getWeight([count = 1[, precise = true]])
+<a name="getWeight{[count = 1]}"/>
+###### getWeight([count = 1])
 > **Description:** N/A  
-> **Parameters:** <ul><li>_count_ - _(optional, default: 1)_</li><li>_precise_ - _(optional, default: true)_</li></ul>
+> **Parameters:** <ul><li>_count_ - _(optional, default: 1)_</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
 local itemtype = ItemType(...)
-itemtype:getWeight(1, true)
+itemtype:getWeight(1)
 ```
 > **Added in version:** 1.0
 
