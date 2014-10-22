@@ -3,6 +3,7 @@ The Forgotten Server can be compiled on a variety of operating systems. We curre
 * [[Compiling on Debian GNU/Linux]]
 * [[Compiling on Fedora]]
 * [[Compiling on FreeBSD]]
+* [[Compiling on Gentoo]]
 * [[Compiling on Mac OS X]]
 * [[Compiling on Ubuntu]]
 * [[Compiling on Windows]]
