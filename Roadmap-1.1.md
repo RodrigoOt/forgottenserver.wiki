@@ -4,6 +4,7 @@
 	* there is no reason for NPCs to walk or talk if no one is there to see it
 * Rewrite admin protocol
 	* allow clients to send Lua code for the server to execute
+	* alternatively, store Lua scripts on the server and allow the admin protocol to run the scripts (safer)
 * Add stronger hashing options
 	* perhaps PBKDF2/scrypt
 	* preferably without external dependencies
@@ -14,3 +15,5 @@
 * Use of more C++11 features:
 	* final/override
 	* emplace for map insertions
+* Remove virtual from all functions that aren't being overridden
+* Use integers instead of floating point numbers for item weight and player capacity
