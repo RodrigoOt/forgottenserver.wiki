@@ -29,6 +29,9 @@
 * Game protocol 10.41 support
 * Browse Field
 * You can now choose default outfits by unlocking them in outfits.xml
+* You can now specify skulls for monsters and NPCs in their xml file
+* Party bonus shared experience is now based on amount of unique vocations
+* Left hand equipment slot is now only for weapons and right hand for shields, you can use the old setting by changing classicEquipmentSlots to "yes" in config.lua
 
 #### Security
 * Added timestamp and random value to gameworld authentication packet to prevent MITM attacks
@@ -113,9 +116,6 @@
 	* onExtendedOpcode(player, opcode, buffer)
 	* onHealthChange(creature, attacker, primaryDamage, primaryType, secondaryDamage, secondaryType, origin)
 	* onManaChange(creature, attacker, manaChange, origin)
-* New Lua functions
-	* sendChannelMessage(channelId, type, message)
-	* getPlayerAccountType(cid)
 * Moved database migrations to scripts in data/migrations/
 * Moved old Lua functions to compat.lua and implemented them using the new metatable functions
 
