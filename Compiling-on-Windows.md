@@ -3,7 +3,7 @@
 To compile The Forgotten Server on Windows, you will need:
 * [Visual Studio 2013](http://www.microsoft.com/visualstudio/eng/visual-studio-2013) (compiler)
 * [TFS SDK v2.0 or later](http://static.otland.net/dl/tfs-sdk-2.0.zip) (libraries)
-* Boost C++ libraries ([32-bit download](http://boost.teeks99.com/bin/1.56.0/boost_1_56_0-msvc-12.0-32.exe), [64-bit download](http://boost.teeks99.com/bin/1.56.0/boost_1_56_0-msvc-12.0-64.exe))
+* Boost C++ libraries ([32-bit download](http://sourceforge.net/projects/boost/files/boost-binaries/1.56.0/boost_1_56_0-msvc-12.0-32.exe/download), [64-bit download](http://sourceforge.net/projects/boost/files/boost-binaries/1.56.0/boost_1_56_0-msvc-12.0-64.exe/download))
 
 #### 2. Install the required software
 
