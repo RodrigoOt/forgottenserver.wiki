@@ -20,3 +20,5 @@
 * Support custom RSA keys
 	* IP Changers must support this, should be supported by the otserv:// specifier, the public key could be specified after version, e.g.:
 		* otserv://shadowcores.twifysoft.net/7171/1041/**publickey**
+* Improve database schema
+	* Consider changes proposed by DevAAC: https://github.com/DevelopersPL/DevAAC/wiki/Recommended-DB-schema-changes
