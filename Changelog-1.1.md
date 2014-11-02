@@ -5,5 +5,5 @@
 
 #### Script interface
 * Events
- * Creature
-  * onChangeOutfit
+	* Creature
+		* onChangeOutfit
