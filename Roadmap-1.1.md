@@ -17,6 +17,7 @@
 	* final/override
 	* emplace for map insertions
 * Remove virtual from all functions that aren't being overridden
+* Remove const_cast where possible
 * ~~Use integers instead of floating point numbers for item weight and player capacity~~
 * Support custom RSA keys
 	* IP Changers must support this, should be supported by the otserv:// specifier, the public key could be specified after version, e.g.:
