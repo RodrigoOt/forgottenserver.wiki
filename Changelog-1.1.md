@@ -12,6 +12,8 @@
 * Events
 	* Creature
 		* onChangeOutfit
+	* Player
+		* onGainSkillTries
 
 #### Data pack
 * Updated scripts to utilize userdata objects more efficiently
