@@ -1,5 +1,6 @@
 =====================
 * Non-blocking SQL queries
+* onStepIn/onStepOut return value should matter, return false should cancel the step, default to return true
 * Idle state for NPCs
 	* there is no reason for NPCs to walk or talk if no one is there to see it
 * Rewrite admin protocol
