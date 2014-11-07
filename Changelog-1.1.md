@@ -10,6 +10,7 @@
 * Use of more C++11 features:
 	* final/override
 	* emplace for map insertions
+* Remove virtual specifier from all functions that aren't being overridden
 
 #### Script interface
 * **Breaking change**: Creature userdata (creature) is now passed to every event callback instead of creature id (cid).
