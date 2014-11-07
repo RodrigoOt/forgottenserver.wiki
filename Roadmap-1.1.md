@@ -16,7 +16,7 @@
 * Lua scripts for quests
 * XTEA SIMD
 * Use of more C++11 features:
-	* final/override
+	* ~~final/override~~
 	* emplace for map insertions
 * Remove virtual from all functions that aren't being overridden
 * Remove const_cast where possible
