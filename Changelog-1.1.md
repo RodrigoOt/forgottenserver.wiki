@@ -6,6 +6,11 @@
 * Fixed a rounding bug with the formula for magic level offline training
 * Fixed a bug allowing players to equip two-handed weapons with a shield when using classic equipment slots.
 
+#### Source code
+* Use of more C++11 features:
+	* final/override
+	* emplace for map insertions
+
 #### Script interface
 * **Breaking change**: Creature userdata (creature) is now passed to every event callback instead of creature id (cid).
 	* This also applies for all subclasses; Monster, NPC and Player.
