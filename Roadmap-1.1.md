@@ -15,9 +15,9 @@
 * Custom item attributes
 * Lua scripts for quests
 * XTEA SIMD
-* Use of more C++11 features:
+* ~~Use of more C++11 features:~~
 	* ~~final/override~~
-	* emplace for map insertions
+	* ~~emplace for map insertions~~
 * Remove virtual from all functions that aren't being overridden
 * Remove const_cast where possible
 * ~~Use integers instead of floating point numbers for item weight and player capacity~~
