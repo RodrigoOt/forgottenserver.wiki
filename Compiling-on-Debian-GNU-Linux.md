@@ -1,4 +1,5 @@
-To compile The Forgotten Server on Debian GNU/Linux you must be using Debian 7 (wheezy) or newer. Debian 6 (squeeze) and older versions are not supported.
+The Forgotten Server v1.0 requires at least gcc 4.6, which is available in Debian 7 (wheezy).
+The Forgotten Server v1.1 requires at least gcc 4.8, which is available in Debian 8 (jessie).
 
 #### 1. Install the required software
 
