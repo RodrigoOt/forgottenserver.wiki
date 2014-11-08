@@ -1,5 +1,5 @@
-The Forgotten Server v1.0 requires at least gcc 4.6, which is available in Debian 7 (wheezy).
-The Forgotten Server v1.1 requires at least gcc 4.8, which is available in Debian 8 (jessie).
+The Forgotten Server v1.0 requires at least gcc 4.6, which is available in Debian 7 (wheezy).  
+The Forgotten Server v1.1 requires at least gcc 4.8, which is available in Debian 8 (jessie).  
 
 #### 1. Install the required software
 
