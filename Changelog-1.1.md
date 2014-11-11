@@ -18,6 +18,8 @@
 * Events
 	* Creature
 		* onChangeOutfit
+		* onAreaCombat
+		* onTargetCombat
 	* Player
 		* onGainSkillTries
 
