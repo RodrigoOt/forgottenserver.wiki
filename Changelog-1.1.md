@@ -1,5 +1,8 @@
 =====================
 #### Engine
+* The following item attributes can now be customized using setAttribute for items: name,
+article, pluralname, weight, attack, defense, extradefense, armor,
+hitchance and shootrange.
 * Increased accuracy of scheduled events
 * Optimized dispatcher and scheduler code
 * Using integers instead of floating point numbers for item weight and player capacity
