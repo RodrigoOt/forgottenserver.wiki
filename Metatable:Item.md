@@ -19,6 +19,7 @@ No description available at the moment.
 [getTopParent()](#getTopParent{})  
 [getType()](#getType{})  
 [getUniqueId()](#getUniqueId{})  
+[hasAttribute(key)](#hasAttribute{key})  
 [hasProperty(property)](#hasProperty{property})  
 [isContainer()](#isContainer{})  
 [isCreature()](#isCreature{})  
@@ -298,6 +299,20 @@ local item = Item(...)
 item:getUniqueId()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="hasAttribute{key}"/>
+###### hasAttribute(key)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_key_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local item = Item(...)
+item:hasAttribute(ITEM_ATTRIBUTE_DESCRIPTION)
+```
+> **Added in version:** 1.1
 
 ***
 
