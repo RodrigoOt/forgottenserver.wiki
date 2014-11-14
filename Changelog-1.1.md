@@ -25,6 +25,8 @@ hitchance and shootrange.
 		* onTargetCombat
 	* Player
 		* onGainSkillTries
+* New functions
+	* item:hasAttribute(key)
 
 #### Data pack
 * Updated scripts to utilize userdata objects more efficiently
