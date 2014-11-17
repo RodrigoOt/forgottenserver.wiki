@@ -4,6 +4,8 @@ No description available at the moment.
 [getArticle()](#getArticle{})  
 [getAttack()](#getAttack{})  
 [getCapacity()](#getCapacity{})  
+[getCharges()](#getCharges{})  
+[getClientId()](#getClientId{})  
 [getDecayId()](#getDecayId{})  
 [getDefense()](#getDefense{})  
 [getDescription()](#getDescription{})  
@@ -11,9 +13,11 @@ No description available at the moment.
 [getElementType()](#getElementType{})  
 [getExtraDefense()](#getExtraDefense{})  
 [getFluidSource()](#getFluidSource{})  
+[getHitChance()](#getHitChance{})  
 [getId()](#getId{})  
 [getName()](#getName{})  
 [getPluralName()](#getPluralName{})  
+[getShootRange()](#getShootRange{})  
 [getSlotPosition()](#getSlotPosition{})  
 [getTransformDeEquipId()](#getTransformDeEquipId{})  
 [getTransformEquipId()](#getTransformEquipId{})  
@@ -87,6 +91,34 @@ local itemtype = ItemType(...)
 itemtype:getCapacity()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="getCharges{}"/>
+###### getCharges()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local itemtype = ItemType(...)
+itemtype:getCharges()
+```
+> **Added in version:** 1.1
+
+***
+
+<a name="getClientId{}"/>
+###### getClientId()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local itemtype = ItemType(...)
+itemtype:getClientId()
+```
+> **Added in version:** 1.1
 
 ***
 
@@ -188,6 +220,20 @@ itemtype:getFluidSource()
 
 ***
 
+<a name="getHitChance{}"/>
+###### getHitChance()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local itemtype = ItemType(...)
+itemtype:getHitChance()
+```
+> **Added in version:** 1.1
+
+***
+
 <a name="getId{}"/>
 ###### getId()
 > **Description:** N/A  
@@ -227,6 +273,20 @@ local itemtype = ItemType(...)
 itemtype:getPluralName()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="getShootRange{}"/>
+###### getShootRange()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local itemtype = ItemType(...)
+itemtype:getShootRange()
+```
+> **Added in version:** 1.1
 
 ***
 
