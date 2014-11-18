@@ -27,6 +27,10 @@ hitchance and shootrange.
 		* onGainSkillTries
 * New functions
 	* item:hasAttribute(key)
+	* itemType:getClientId()
+	* itemType:getCharges()
+	* itemType:getHitChange()
+	* itemType:getShootRange()
 
 #### Data pack
 * Updated scripts to utilize userdata objects more efficiently
