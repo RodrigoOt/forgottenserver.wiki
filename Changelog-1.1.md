@@ -9,11 +9,15 @@ hitchance and shootrange.
 * Fixed a rounding bug with the formula for magic level offline training
 * Fixed a bug allowing players to equip two-handed weapons with a shield when using classic equipment slots.
 
+#### Features
+* Mana drain now counts as damage
+
 #### Source code
 * Use of more C++11 features:
 	* final/override
 	* emplace for map insertions
 * Remove virtual specifier from all functions that aren't being overridden
+* Fix linking with LuaJIT on Mac OS X
 
 #### Script interface
 * **Breaking change**: Creature userdata (creature) is now passed to every event callback instead of creature id (cid).
