@@ -26,6 +26,7 @@
 		* otserv://shadowcores.twifysoft.net/7171/1041/**publickey**
 * Improve database schema
 	* Consider changes proposed by DevAAC: https://github.com/DevelopersPL/DevAAC/wiki/Recommended-DB-schema-changes
+* XML tag for each flag in groups.xml with value 0 or 1 to make it more maintainable instead of a single int representing the value for all flags
 
 Backlog from 1.0:
 * Move old Lua functions to compat.lua
