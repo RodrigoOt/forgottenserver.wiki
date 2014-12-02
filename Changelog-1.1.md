@@ -2,12 +2,13 @@
 #### Engine
 * The following item attributes can now be customized using setAttribute for items: name,
 article, pluralname, weight, attack, defense, extradefense, armor,
-hitchance and shootrange.
+hitchance and shootrange
 * Increased accuracy of scheduled events
 * Optimized dispatcher and scheduler code
 * Using integers instead of floating point numbers for item weight and player capacity
+* Using max packet length from MySQL in DBInsert class to know when it is appropriate to execute the query
 * Fixed a rounding bug with the formula for magic level offline training
-* Fixed a bug allowing players to equip two-handed weapons with a shield when using classic equipment slots.
+* Fixed a bug allowing players to equip two-handed weapons with a shield when using classic equipment slots
 
 #### Features
 * Mana drain now counts as damage
@@ -20,8 +21,8 @@ hitchance and shootrange.
 * Fix linking with LuaJIT on Mac OS X
 
 #### Script interface
-* **Breaking change**: Creature userdata (creature) is now passed to every event callback instead of creature id (cid).
-	* This also applies for all subclasses; Monster, NPC and Player.
+* **Breaking change**: Creature userdata (creature) is now passed to every event callback instead of creature id (cid)
+	* This also applies for all subclasses; Monster, NPC and Player
 * Events
 	* Creature
 		* onChangeOutfit
