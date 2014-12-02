@@ -11,7 +11,7 @@
 * Add stronger hashing options
 	* perhaps PBKDF2/scrypt
 	* preferably without external dependencies
-* Use max packet length from MySQL in DBInsert class to know when it is appropriate to execute the query
+* ~~Use max packet length from MySQL in DBInsert class to know when it is appropriate to execute the query~~
 * Custom item attributes
 * Lua scripts for quests
 * XTEA SIMD
