@@ -1,5 +1,5 @@
 =====================
-* Non-blocking SQL queries
+* ~~Non-blocking SQL queries~~
 * Use a global script interface for NPCs instead of a separate one for each NPC
 	* also clean up unnecessary reset() calls
 * onStepIn/onStepOut return value should matter, return false should cancel the step, default to return true
