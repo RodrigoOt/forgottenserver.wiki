@@ -19,6 +19,7 @@ No description available at the moment.
 [getTopParent()](#getTopParent{})  
 [getType()](#getType{})  
 [getUniqueId()](#getUniqueId{})  
+[getWeight()](#getWeight{})  
 [hasAttribute(key)](#hasAttribute{key})  
 [hasProperty(property)](#hasProperty{property})  
 [isContainer()](#isContainer{})  
@@ -299,6 +300,20 @@ local item = Item(...)
 item:getUniqueId()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="getWeight{}"/>
+###### getWeight()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local item = Item(...)
+item:getWeight()
+```
+> **Added in version:** 1.1
 
 ***
 
