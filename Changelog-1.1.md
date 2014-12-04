@@ -1,6 +1,6 @@
 =====================
 #### Engine
-* Non-blocking SQL queries (with Lua function db.asyncQuery).
+* Non-blocking SQL queries
 * The following item attributes can now be customized using setAttribute for items: name,
 article, pluralname, weight, attack, defense, extradefense, armor,
 hitchance and shootrange
