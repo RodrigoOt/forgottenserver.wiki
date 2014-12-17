@@ -8,6 +8,7 @@ hitchance and shootrange
 * Optimized dispatcher and scheduler code
 * Using integers instead of floating point numbers for item weight and player capacity
 * Using max packet length from MySQL in DBInsert class to know when it is appropriate to execute the query
+* Rewritten skills code to handle 64-bit tries for magic level and skills properly
 * Fixed a rounding bug with the formula for magic level offline training
 * Fixed a bug allowing players to equip two-handed weapons with a shield when using classic equipment slots
 
