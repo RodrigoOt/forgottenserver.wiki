@@ -13,9 +13,9 @@ Once you have downloaded the software listed in the step above, begin by install
 
 If you have a Git client installed, you can clone the latest copy with this command:
 
-	$ git clone https://github.com/otland/forgottenserver.git
+	> git clone https://github.com/otland/forgottenserver.git
 
-If you don't have a Git client installed, you can download the latest copy of The Forgottne Server from this URL: https://github.com/otland/forgottenserver/archive/master.zip
+If you don't have a Git client installed, you can download the latest copy of The Forgotten Server from this URL: https://github.com/otland/forgottenserver/archive/master.zip
 
 #### 4. Build
 
