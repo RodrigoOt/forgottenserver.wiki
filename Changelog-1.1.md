@@ -29,6 +29,7 @@ hitchance and shootrange
 * **Breaking change**: Creature userdata (creature) is now passed to every event callback instead of creature id (cid)
 	* This also applies for all subclasses; Monster, NPC and Player
 * Items passed to Lua event callbacks can now be utilized directly as userdata. You can still access itemid, uid, actionid and type by accessing them as table properties.
+* Functions getSkull() and setSkull() can now be called for any creature (previously only for players).
 * Events
 	* Creature
 		* onChangeOutfit
