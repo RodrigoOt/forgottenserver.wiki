@@ -59,7 +59,6 @@ local player = Player(name or wildcard)
 [getSkillLevel(skillType)](#getSkillLevel{skillType})  
 [getSkillPercent(skillType)](#getSkillPercent{skillType})  
 [getSkillTries(skillType)](#getSkillTries{skillType})  
-[getSkull()](#getSkull{})  
 [getSkullTime()](#getSkullTime{})  
 [getSlotItem(slot)](#getSlotItem{slot})  
 [getSoul()](#getSoul{})  
@@ -100,7 +99,6 @@ local player = Player(name or wildcard)
 [setGuildNick(nick)](#setGuildNick{nick})  
 [setMaxMana(maxMana)](#setMaxMana{maxMana})  
 [setSex(newSex)](#setSex{newSex})  
-[setSkull(skull)](#setSkull{skull})  
 [setSkullTime(skullTime)](#setSkullTime{skullTime})  
 [setStamina(stamina)](#setStamina{stamina})  
 [setStorageValue(key, value)](#setStorageValue{key, value})  
@@ -853,20 +851,6 @@ player:getSkillTries(SKILL_FIST)
 
 ***
 
-<a name="getSkull{}"/>
-###### getSkull()
-> **Description:** N/A  
-> **Parameters:** None  
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local player = Player(...)
-player:getSkull()
-```
-> **Added in version:** 1.0
-
-***
-
 <a name="getSkullTime{}"/>
 ###### getSkullTime()
 > **Description:** N/A  
@@ -1422,20 +1406,6 @@ player:setMaxMana(35)
 ```Lua
 local player = Player(...)
 player:setSex(PLAYERSEX_MALE)
-```
-> **Added in version:** 1.0
-
-***
-
-<a name="setSkull{skull}"/>
-###### setSkull(skull)
-> **Description:** N/A  
-> **Parameters:** <ul><li>_skull_ - _No description_</li></ul>
-> **Returns:** N/A  
-> **Example:** 
-```Lua
-local player = Player(...)
-player:setSkull(SKULL_RED)
 ```
 > **Added in version:** 1.0
 
