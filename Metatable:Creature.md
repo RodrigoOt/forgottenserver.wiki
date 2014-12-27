@@ -31,6 +31,7 @@ local creature = Creature(name)
 [getParent()](#getParent{})  
 [getPathTo(pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]])](#getPathTo{pos[, minTargetDist = 0[, maxTargetDist = 1[, fullPathSearch = true[, clearSight = true[, maxSearchDist = 0]]]]]})  
 [getPosition()](#getPosition{})  
+[getSkull()](#getSkull{})  
 [getSpeed()](#getSpeed{})  
 [getSummons()](#getSummons{})  
 [getTarget()](#getTarget{})  
@@ -55,6 +56,7 @@ local creature = Creature(name)
 [setMaster(master)](#setMaster{master})  
 [setMaxHealth(maxHealth)](#setMaxHealth{maxHealth})  
 [setOutfit(outfit)](#setOutfit{outfit})  
+[setSkull(skull)](#setSkull{skull}) 
 [setTarget(target)](#setTarget{target})  
 [teleportTo(position[, pushMovement = false])](#teleportTo{position[, pushMovement = false]})  
 [unregisterEvent(name)](#unregisterEvent{name})  
@@ -398,6 +400,20 @@ creature:getPosition()
 
 ***
 
+<a name="getSkull{}"/>
+###### getSkull()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local creature = Creature(...)
+creature:getSkull()
+```
+> **Added in version:** 1.0 for players, since 1.1 for any creature
+
+***
+
 <a name="getSpeed{}"/>
 ###### getSpeed()
 > **Description:** N/A  
@@ -731,6 +747,20 @@ local creature = Creature(...)
 creature:setOutfit(unknown)
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="setSkull{skull}"/>
+###### setSkull(skull)
+> **Description:** N/A  
+> **Parameters:** <ul><li>_skull_ - _No description_</li></ul>
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local creature = Creature(...)
+creature:setSkull(SKULL_RED)
+```
+> **Added in version:** 1.0 for players, since 1.1 for any creature
 
 ***
 
