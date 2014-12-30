@@ -16,7 +16,7 @@ hitchance and shootrange
 
 #### Features
 * Mana drain now counts as damage
-* Weapon action (previously called ammoaction in items.xml, now action in weapons.xml) can now be applied for any weapon
+* Weapon action (previously called ammoaction in items.xml, now action in weapons.xml) can now be applied to any weapon
 
 #### Source code
 * Use of more C++11 features:
