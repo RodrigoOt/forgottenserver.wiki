@@ -6,6 +6,7 @@ article, pluralname, weight, attack, defense, extradefense, armor,
 hitchance and shootrange
 * Increased accuracy of scheduled events
 * Optimized dispatcher and scheduler code
+* **Breaking change**: Moved ammoaction and breakchance from items.xml to weapons.xml, ammoaction is now just referred to as action and works for any type of weapon
 * Using integers instead of floating point numbers for item weight and player capacity
 * Using max packet length from MySQL in DBInsert class to know when it is appropriate to execute the query
 * Rewritten skills code to handle 64-bit tries for magic level and skills properly
@@ -15,6 +16,7 @@ hitchance and shootrange
 
 #### Features
 * Mana drain now counts as damage
+* Weapon action (previously called ammoaction in items.xml, now action in weapons.xml) can now be applied for any weapon
 
 #### Source code
 * Use of more C++11 features:
@@ -47,3 +49,5 @@ hitchance and shootrange
 
 #### Data pack
 * Updated scripts to utilize userdata objects more efficiently
+* Removed function="default" from weapons.xml
+* Moved ammoaction and breakchance from items.xml to weapons.xml
