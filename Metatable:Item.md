@@ -26,7 +26,7 @@ No description available at the moment.
 [isCreature()](#isCreature{})  
 [isItem()](#isItem{})  
 [isTeleport()](#isTeleport{})  
-[moveTo(position)](#moveTo{position})  
+[moveTo(position or cylinder)](#moveTo{position or cylinder})  
 [remove([count = -1])](#remove{[count = -1]})  
 [removeAttribute(key)](#removeAttribute{key})  
 [setActionId(actionId)](#setActionId{actionId})  
@@ -401,17 +401,17 @@ item:isTeleport()
 
 ***
 
-<a name="moveTo{position}"/>
-###### moveTo(position)
+<a name="moveTo{position or cylinder}"/>
+###### moveTo(position or cylinder)
 > **Description:** N/A  
-> **Parameters:** <ul><li>_position_ - _No description_</li></ul>
+> **Parameters:** <ul><li>_position or cylinder_ - _Supported cylinders are: Container, Player and Tile._</li></ul>
 > **Returns:** N/A  
 > **Example:** 
 ```Lua
 local item = Item(...)
 item:moveTo(Position())
 ```
-> **Added in version:** 1.0
+> **Added in version:** 1.0 (only position), extended with support for cylinders in 1.1
 
 ***
 
