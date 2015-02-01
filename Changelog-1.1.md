@@ -6,6 +6,7 @@ article, pluralname, weight, attack, defense, extradefense, armor,
 hitchance and shootrange
 * Increased accuracy of scheduled events
 * Optimized dispatcher and scheduler code
+* Moved drop loot code from the engine to data/creaturescripts/scripts/droploot.lua
 * **Breaking change**: Moved ammoaction and breakchance from items.xml to weapons.xml, ammoaction is now just referred to as action and works for any type of weapon
 * Using integers instead of floating point numbers for item weight and player capacity
 * Using max packet length from MySQL in DBInsert class to know when it is appropriate to execute the query
