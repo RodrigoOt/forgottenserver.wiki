@@ -1,6 +1,16 @@
 =====================
 * Built-in HTTP JSON API using Lua scripts to get real-time data from the server
   * should replace the status protocol
+* Rewrite admin protocol
+	* allow clients to send Lua code for the server to execute
+	* alternatively, store Lua scripts on the server and allow the admin protocol to run the scripts (safer)
+* Add stronger hashing options
+	* perhaps PBKDF2/scrypt
+	* preferably without external dependencies
+* Custom item attributes
+* Lua scripts for quests
+* XTEA SIMD
+* XML tag for each flag in groups.xml with value 0 or 1 to make it more maintainable instead of a single int representing the value for all flags
 * Dropping boost dependency:
   * use asio C++ library
   * monitor progress of C++17 networking
