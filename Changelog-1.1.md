@@ -47,6 +47,7 @@ hitchance and shootrange
 	* itemType:getCharges()
 	* itemType:getHitChange()
 	* itemType:getShootRange()
+	* player:getLastLogout()
 
 #### Data pack
 * Updated scripts to utilize userdata objects more efficiently
