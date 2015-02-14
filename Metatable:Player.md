@@ -48,6 +48,7 @@ local player = Player(name or wildcard)
 [getItemById(itemId, deepSearch[, subType = -1])](#getItemById{itemId, deepSearch[, subType = -1]})  
 [getItemCount(itemId[, subType = -1])](#getItemCount{itemId[, subType = -1]})  
 [getLastLoginSaved()](#getLastLoginSaved{})  
+[getLastLogout()](#getLastLogout{})  
 [getLevel()](#getLevel{})  
 [getMagicLevel()](#getMagicLevel{})  
 [getManaSpent()](#getManaSpent{})  
@@ -694,6 +695,20 @@ local player = Player(...)
 player:getLastLoginSaved()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="getLastLogout{}"/>
+###### getLastLogout()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local player = Player(...)
+player:getLastLogout()
+```
+> **Added in version:** 1.1
 
 ***
 
