@@ -46,6 +46,7 @@ hitchance and shootrange
 	* itemType:getClientId()
 	* itemType:getCharges()
 	* itemType:getHitChange()
+	* itemType:getRequiredLevel()
 	* itemType:getShootRange()
 	* player:getLastLogout()
 
