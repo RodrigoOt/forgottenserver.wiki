@@ -17,6 +17,7 @@ No description available at the moment.
 [getId()](#getId{})  
 [getName()](#getName{})  
 [getPluralName()](#getPluralName{})  
+[getRequiredLevel()](#getRequiredLevel{})  
 [getShootRange()](#getShootRange{})  
 [getSlotPosition()](#getSlotPosition{})  
 [getTransformDeEquipId()](#getTransformDeEquipId{})  
@@ -273,6 +274,20 @@ local itemtype = ItemType(...)
 itemtype:getPluralName()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="getRequiredLevel{}"/>
+###### getRequiredLevel()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** N/A  
+> **Example:** 
+```Lua
+local itemtype = ItemType(...)
+itemtype:getRequiredLevel()
+```
+> **Added in version:** 1.1
 
 ***
 
