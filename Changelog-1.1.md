@@ -4,6 +4,7 @@
 * The following item attributes can now be customized using setAttribute for items: name,
 article, pluralname, weight, attack, defense, extradefense, armor,
 hitchance and shootrange
+* Improved XML error handling to show line number, line and a caret pointing at the character where parsing failed
 * Increased accuracy of scheduled events
 * Optimized dispatcher and scheduler code
 * Moved drop loot code from the engine to data/creaturescripts/scripts/droploot.lua
