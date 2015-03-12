@@ -1,6 +1,7 @@
 ###Game
 ####Available methods:
 [createItem(itemId, count[, position])](#Game.createItem{itemId, count[, position]})  
+[createContainer(itemId, size[, position])](#Game.createContainer{itemId, size[, position]})  
 [createMonster(monsterName, position[, extended = false[, force = false]])](#Game.createMonster{monsterName, position[, extended = false[, force = false]]})  
 [createNpc(npcName, position[, extended = false[, force = false]])](#Game.createNpc{npcName, position[, extended = false[, force = false]]})  
 [createTile(x, y, z[, isDynamic = false])](#Game.createTile{x, y, z[, isDynamic = false]})  
@@ -39,6 +40,24 @@ local player = Player(...)
 player:addItemEx(Game.createItem(2400, 1))
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="Game.createContainer{itemId, size[, position]}"/>
+###### Game.createContainer(itemId, size[, position])
+> **Description:** Creates a container with given size.  
+> **Parameters:** <ul><li>_itemId_ - _Id of the item to be created_</li><li>_size_ - _Size of the container_</li><li>_position_ - _Where do we place it? (optional)_</li></ul>
+> **Returns:** The container created. (userdata)  
+> **Example:** 
+```Lua
+-- Create an amulet of loss as a container with size 5 at position: x 100, y 100, z 7.
+local item = Game.createContainer(ITEM_AMULETOFLOSS, 5, Position(100, 100, 7))
+--
+-- Create a temporary container that is given to a player (if it isn't moved from creation it will be deleted)
+local player = Player(...)
+player:addItemEx(Game.createContainer(ITEM_AMULETOFLOSS, 5))
+```
+> **Added in version:** 1.1
 
 ***
 
