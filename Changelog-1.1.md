@@ -15,6 +15,7 @@ hitchance and shootrange
 * Fixed a rounding bug with the formula for magic level offline training
 * Fixed a bug allowing players to equip two-handed weapons with a shield when using classic equipment slots
 * Fixed a bug where stamina wouldn't be consumed for some players in a party with shared experience enabled
+* Fixed a bug where using magic field runes would give the player protection zone lock regardless of PVP engagement
 
 #### Features
 * Mana drain now counts as damage
