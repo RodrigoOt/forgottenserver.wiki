@@ -26,6 +26,7 @@ No description available at the moment.
 [isCreature()](#isCreature{})  
 [isItem()](#isItem{})  
 [isTeleport()](#isTeleport{})  
+[isTile()](#isTile{})  
 [moveTo(position or cylinder)](#moveTo{position or cylinder})  
 [remove([count = -1])](#remove{[count = -1]})  
 [removeAttribute(key)](#removeAttribute{key})  
@@ -398,6 +399,20 @@ local item = Item(...)
 item:isTeleport()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="isTile{}"/>
+###### isTile()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** false  
+> **Example:** 
+```Lua
+local item = Item(...)
+item:isTile()
+```
+> **Added in version:** 1.1
 
 ***
 
