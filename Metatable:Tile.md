@@ -26,6 +26,9 @@ No description available at the moment.
 [getTopVisibleThing(creature)](#getTopVisibleThing{creature})  
 [hasFlag(flag)](#hasFlag{flag})  
 [hasProperty(property[, item])](#hasProperty{property[, item]})  
+[isCreature()](#isCreature{})  
+[isItem()](#isItem{})  
+[isTile()](#isTile{})  
 [queryAdd(thing[, flags])](#queryAdd{thing[, flags]})  
 
 
@@ -392,6 +395,48 @@ local tile = Tile(...)
 tile:hasProperty(unknown, nil)
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="isCreature{}"/>
+###### isCreature()
+> **Description:** N/A  
+> **Parameters:** None
+> **Returns:** false  
+> **Example:** 
+```Lua
+local tile = Tile(...)
+tile:isCreature()
+```
+> **Added in version:** 1.1
+
+***
+
+<a name="isItem{}"/>
+###### isItem()
+> **Description:** N/A  
+> **Parameters:** None
+> **Returns:** false  
+> **Example:** 
+```Lua
+local tile = Tile(...)
+tile:isItem()
+```
+> **Added in version:** 1.1
+
+***
+
+<a name="isTile{}"/>
+###### isTile()
+> **Description:** N/A  
+> **Parameters:** None
+> **Returns:** true  
+> **Example:** 
+```Lua
+local tile = Tile(...)
+tile:isTile()
+```
+> **Added in version:** 1.1
 
 ***
 
