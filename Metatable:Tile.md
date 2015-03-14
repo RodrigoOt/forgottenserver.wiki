@@ -401,7 +401,7 @@ tile:hasProperty(unknown, nil)
 <a name="isCreature{}"/>
 ###### isCreature()
 > **Description:** N/A  
-> **Parameters:** None
+> **Parameters:** None  
 > **Returns:** false  
 > **Example:** 
 ```Lua
@@ -415,7 +415,7 @@ tile:isCreature()
 <a name="isItem{}"/>
 ###### isItem()
 > **Description:** N/A  
-> **Parameters:** None
+> **Parameters:** None  
 > **Returns:** false  
 > **Example:** 
 ```Lua
@@ -429,7 +429,7 @@ tile:isItem()
 <a name="isTile{}"/>
 ###### isTile()
 > **Description:** N/A  
-> **Parameters:** None
+> **Parameters:** None  
 > **Returns:** true  
 > **Example:** 
 ```Lua
