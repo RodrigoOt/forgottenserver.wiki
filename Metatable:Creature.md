@@ -44,6 +44,7 @@ local creature = Creature(name)
 [isNpc()](#isNpc{})  
 [isPlayer()](#isPlayer{})  
 [isRemoved()](#isRemoved{})  
+[isTile()](#isTile{})  
 [registerEvent(name)](#registerEvent{name})  
 [remove()](#remove{})  
 [removeCondition(conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]])](#removeCondition{conditionType[, conditionId = CONDITIONID_COMBAT[, subId = 0[, force = false]]]})  
@@ -579,6 +580,20 @@ local creature = Creature(...)
 creature:isRemoved()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="isTile{}"/>
+###### isTile()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** false  
+> **Example:** 
+```Lua
+local creature = Creature(...)
+creature:isTile()
+```
+> **Added in version:** 1.1
 
 ***
 
