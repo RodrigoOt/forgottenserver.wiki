@@ -13,6 +13,7 @@ hitchance and shootrange
 * Using max packet length from MySQL in DBInsert class to know when it is appropriate to execute the query
 * Rewritten skills code to handle 64-bit tries for magic level and skills properly
 * Removed config variable noDamageToSameLookfeet as it can be implemented using onHealthChange and onManaChange
+* Removed stackpos from position tables sent to onUse and onCastSpell for performance reasons as stackpos is rarely used and can be fetched using Tile.getThingIndex when necessary
 * Fixed a rounding bug with the formula for magic level offline training
 * Fixed a bug allowing players to equip two-handed weapons with a shield when using classic equipment slots
 * Fixed a bug where stamina wouldn't be consumed for some players in a party with shared experience enabled
@@ -55,6 +56,7 @@ hitchance and shootrange
 	* ItemType.getLastLogout(self)
 
 #### Data pack
+* Moved compat.lua and core Lua API functions into data/lib/ (data/lib/compat/ and data/lib/core/) from global.lua
 * Updated scripts to utilize userdata objects more efficiently
 * Removed function="default" from weapons.xml
 * Moved ammoaction and breakchance from items.xml to weapons.xml
