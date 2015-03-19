@@ -2,7 +2,7 @@ No description available at the moment.
 ###Available methods:
 [addFriend(creature)](#addFriend{creature})  
 [addTarget(creature[, pushFront = false])](#addTarget{creature[, pushFront = false]})  
-[despawn()](#despawn{})  
+[isInSpawnRange([position])](#isInSpawnRange{[position]})  
 [getFriendCount()](#getFriendCount{})  
 [getFriendList()](#getFriendList{})  
 [getSpawnPosition()](#getSpawnPosition{})  
@@ -51,17 +51,17 @@ monster:addTarget(some_userdata, false)
 
 ***
 
-<a name="despawn{}"/>
-###### despawn()
+<a name="isInSpawnRange{[position]}"/>
+###### isInSpawnRange()
 > **Description:** N/A  
-> **Parameters:** None  
-> **Returns:** N/A  
+> **Parameters:** <ul><li>_position_ - _(optional, default: monster position)_</li></ul>  
+> **Returns:** true if the position is in spawn range, otherwise false  
 > **Example:** 
 ```Lua
 local monster = Monster(...)
-monster:despawn()
+monster:isInSpawnRange()
 ```
-> **Added in version:** 1.0
+> **Added in version:** 1.1
 
 ***
 
