@@ -54,6 +54,10 @@ hitchance and shootrange
 	* ItemType.getRequiredLevel(self)
 	* ItemType.getShootRange(self)
 	* ItemType.getLastLogout(self)
+	* Monster.isInSpawnRange(self[, position])
+* Removed function
+	* Monster.despawn(self)
+		* removed in favor of Monster.isInSpawnRange
 
 #### Data pack
 * Moved compat.lua and core Lua API functions into data/lib/ (data/lib/compat/ and data/lib/core/) from global.lua
