@@ -22,3 +22,14 @@
 * Rename data members not to use "m_"-style names
   * use this-> to avoid conflicting names
 * Rename functions and variables that begin with underscore as they are reserved
+* onStepIn/onStepOut return value should matter, return false should cancel the step, default to return true
+* Idle state for NPCs
+	* there is no reason for NPCs to walk or talk if no one is there to see it
+* Support custom RSA keys
+	* IP Changers must support this, should be supported by the otserv:// specifier, the public key could be specified after version, e.g.:
+		* otserv://shadowcores.twifysoft.net/7171/1041/**publickey**
+* Remove const_cast where possible
+
+Backlog:
+* Move old Lua functions to compat.lua
+* Move commands to talkactions
