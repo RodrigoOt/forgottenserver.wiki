@@ -1,4 +1,5 @@
 =====================
+* Rewrite the Lua NPC system
 * Built-in HTTP JSON API using Lua scripts to get real-time data from the server
   * should replace the status protocol
 * Rewrite admin protocol
@@ -23,7 +24,7 @@
   * use this-> to avoid conflicting names
 * Rename functions and variables that begin with underscore as they are reserved
 
-Backlog:
+**Backlog:**
 * Move old Lua functions to compat.lua
 * Move commands to talkactions
 * onStepIn/onStepOut return value should matter, return false should cancel the step, default to return true
