@@ -25,6 +25,7 @@ No description available at the moment.
 [isContainer()](#isContainer{})  
 [isCreature()](#isCreature{})  
 [isItem()](#isItem{})  
+[isPlayer()](#isPlayer{})  
 [isTeleport()](#isTeleport{})  
 [isTile()](#isTile{})  
 [moveTo(position or cylinder)](#moveTo{position or cylinder})  
@@ -385,6 +386,20 @@ local item = Item(...)
 item:isItem()
 ```
 > **Added in version:** 1.0
+
+***
+
+<a name="isPlayer{}"/>
+###### isPlayer()
+> **Description:** N/A  
+> **Parameters:** None  
+> **Returns:** false  
+> **Example:** 
+```Lua
+local item = Item(...)
+item:isPlayer()
+```
+> **Added in version:** 1.1
 
 ***
 
