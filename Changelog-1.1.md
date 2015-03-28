@@ -20,6 +20,7 @@ hitchance and shootrange
 * Fixed a bug where using magic field runes would give the player protection zone lock regardless of PVP engagement
 
 #### Features
+* Game protocol 10.76 support
 * Mana drain now counts as damage
 * Weapon action (previously called ammoaction in items.xml, now action in weapons.xml) can now be applied to any weapon
 
