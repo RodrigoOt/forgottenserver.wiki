@@ -39,3 +39,7 @@ If you are using a command-line interface it could look like this:
 	user@host:~/projects/forgottenserver/build$ cmake ..
 
 After successfully running CMake, your compiler should be ready to compile The Forgotten Server from the build files generated in the build directory.
+
+
+	user@host:~/projects/forgottenserver/build$ make
+
