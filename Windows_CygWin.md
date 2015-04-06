@@ -1,1 +1,3 @@
-## Compiling Forgottenserver on windows with CygWin
+### Compiling Forgottenserver on windows with CygWin
+
+***
