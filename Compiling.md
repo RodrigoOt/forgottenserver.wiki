@@ -17,7 +17,7 @@ To download the source code, you will need [Git](http://git-scm.com/) (alternati
 
 For CygWin:
 
-	$ git clone https://github.com/RodrigoOt/fogottenserver_cygwin.git
+	$ git clone -b master_patched_for_cygwin https://github.com/RodrigoOt/fogottenserver.git
 
 To compile the required libraries and The Forgotten Server, you will need a compiler and a set of libraries. We recommend [GCC](http://gcc.gnu.org/) or [Clang](http://clang.llvm.org/).
 
