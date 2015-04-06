@@ -14,6 +14,8 @@ No worries if your system is not listed above, chances are that it can be compil
 To download the source code, you will need [Git](http://git-scm.com/) (alternatively download a copy from GitHub and skip this step). Once you have installed Git, run this command to download a copy of the source code:
 
 	$ git clone https://github.com/otland/forgottenserver.git
+For CygWin:
+	$ git clone https://github.com/RodrigoOt/fogottenserver_cygwin.git
 
 To compile the required libraries and The Forgotten Server, you will need a compiler and a set of libraries. We recommend [GCC](http://gcc.gnu.org/) or [Clang](http://clang.llvm.org/).
 
