@@ -11,9 +11,10 @@ Install gcc and all dependencies, Compilation will fail if Mingw is installed, u
 
 Get the the branch patched for CygWin.
 
-`$ git clone -b master_patched_for_cygwin`
+`$ git clone -b master_patched_for_cygwin https://github.com/RodrigoOt/forgottenserver.git`
 
 ok good look
 
+Regards
 Enjoy.
 
